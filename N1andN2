@@ -1,0 +1,1664 @@
+N2 gene
+
+
+Last login: Wed Oct 29 13:49:02 on ttys001
+(base) fred@192 Downloads % conda install hyphy
+2 channel Terms of Service accepted
+Channels:
+ - bioconda
+ - conda-forge
+ - defaults
+Platform: osx-arm64
+Collecting package metadata (repodata.json): done
+Solving environment: done
+==> WARNING: A newer version of conda exists. <==
+    current version: 25.7.0
+    latest version: 25.9.1
+Please update conda by running
+    $ conda update -n base -c conda-forge conda
+# All requested packages already installed.
+(base) fred@192 Downloads % hyphy -i
+HYPHY 2.5.64(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.2.13)
+***************** TYPES OF STANDARD ANALYSES *****************
+	(1) Selection Analyses
+	(2) Evolutionary Hypothesis Testing
+	(3) Relative evolutionary rate inference
+	(4) Coevolutionary analysis
+	(5) Basic Analyses
+	(6) Codon Selection Analyses
+	(7) Compartmentalization
+	(8) Data File Tools
+	(9) Miscellaneous
+	(10) Model Comparison
+	(11) Molecular Clock
+	(12) Phylogeny Reconstruction
+	(13) Positive Selection
+	(14) Recombination
+	(15) Selection/Recombination
+	(16) Relative Rate
+	(17) Relative Ratio
+ Please select type of analyses you want to list (or press ENTER to process custom batch file):1
+***************** FILES IN 'Selection Analyses' ***************** 
+	(1) [MEME] Test for episodic site-level selection using MEME (Mixed Effects Model of Evolution).
+	(2) [FEL] Test for pervasive site-level selection using FEL (Fixed Effects Likelihood).
+	(3) [SLAC] Test for pervasive site-level selection using SLAC (Single Likelihood Ancestor Counting).
+	(4) [FUBAR] Test for pervasive site-level selection using FUBAR (Fast Unconstrained Bayesian AppRoximation for inferring selection).
+	(5) [BUSTED] Test for episodic gene-wide selection using BUSTED (Branch-site Unrestricted Statistical Test of Episodic Diversification).
+	(6) [aBSREL] Test for lineage-specific evolution using the branch-site method aBS-REL (Adaptive Branch-Site Random Effects Likelihood).
+	(7) [RELAX] Test for relaxation of selection pressure along a specified set of test branches using RELAX (a random effects test of selection relaxation).
+	(8) [FADE] Test a protein alignment for directional selection towards specific amino acids along a specified set of test branches using FADE (a FUBAR Approach to Directional Evolution).
+	(9) [PRIME] 
+	(10) [Error-Filter] Use a BUSTED-E model fit to clean-up a sequence alignment
+ Please select the analysis you would like to perform (or press ENTER to return to the list of analysis types):2
+Analysis Description
+--------------------
+FEL (Fixed Effects Likelihood) estimates site-wise synonymous (&alpha;)
+and non-synonymous (&beta;) rates, and uses a likelihood ratio test to
+determine if beta &neq; alpha at a site. The estimates aggregate
+information over all branches, so the signal is derived from pervasive
+diversification or conservation. A subset of branches can be selected
+for testing as well, in which case an additional (nuisance) parameter
+will be inferred -- the non-synonymous rate on branches NOT selected for
+testing. Multiple partitions within a NEXUS file are also supported for
+recombination - aware analysis. Version 2.5 adds MH support. 
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+- __Citation__: Not So Different After All: A Comparison of Methods for Detecting Amino
+Acid Sites Under Selection (2005). _Mol Biol Evol_ 22 (5): 1208-1222
+- __Written by__: Sergei L Kosakovsky Pond and Simon DW Frost
+- __Contact Information__: spond@temple.edu
+- __Analysis Version__: 2.5
+####Choose Genetic Code
+1. [**Universal**] Universal code. (Genebank transl_table=1).
+2. [**Vertebrate-mtDNA**] Vertebrate mitochondrial DNA code. (Genebank transl_table=2).
+3. [**Yeast-mtDNA**] Yeast mitochondrial DNA code. (Genebank transl_table=3).
+4. [**Mold-Protozoan-mtDNA**] Mold, Protozoan and Coelenterate mitochondrial DNA and the Mycloplasma/Spiroplasma code. (Genebank transl_table=4).
+5. [**Invertebrate-mtDNA**] Invertebrate mitochondrial DNA code. (Genebank transl_table=5).
+6. [**Ciliate-Nuclear**] Ciliate, Dasycladacean and Hexamita Nuclear code. (Genebank transl_table=6).
+7. [**Echinoderm-mtDNA**] Echinoderm mitochondrial DNA code. (Genebank transl_table=9).
+8. [**Euplotid-Nuclear**] Euplotid Nuclear code. (Genebank transl_table=10).
+9. [**Alt-Yeast-Nuclear**] Alternative Yeast Nuclear code. (Genebank transl_table=12).
+10. [**Ascidian-mtDNA**] Ascidian mitochondrial DNA code. (Genebank transl_table=13).
+11. [**Flatworm-mtDNA**] Flatworm mitochondrial DNA code. (Genebank transl_table=14).
+12. [**Blepharisma-Nuclear**] Blepharisma Nuclear code. (Genebank transl_table=15).
+13. [**Chlorophycean-mtDNA**] Chlorophycean Mitochondrial Code (transl_table=16).
+14. [**Trematode-mtDNA**] Trematode Mitochondrial Code (transl_table=21).
+15. [**Scenedesmus-obliquus-mtDNA**] Scenedesmus obliquus mitochondrial Code (transl_table=22).
+16. [**Thraustochytrium-mtDNA**] Thraustochytrium Mitochondrial Code (transl_table=23).
+17. [**Pterobranchia-mtDNA**] Pterobranchia Mitochondrial Code (transl_table=24).
+18. [**SR1-and-Gracilibacteria**] Candidate Division SR1 and Gracilibacteria Code (transl_table=25).
+19. [**Pachysolen-Nuclear**] Pachysolen tannophilus Nuclear Code (transl_table=26).
+20. [**Mesodinium-Nuclear**] Mesodinium Nuclear Code (transl_table=29)
+21. [**Peritrich-Nuclear**] Peritrich Nuclear Code (transl_table=30)
+22. [**Cephalodiscidae-mtDNA**] Cephalodiscidae Mitochondrial UAA-Tyr Code (transl_table=33)
+>Please choose an option (or press q to cancel selection):1
+>Select a coding sequence alignment file (`/Users/fred/Downloads/`) N2_master_TRIMMED.fas
+-------
+>[WARNING] '/Users/fred/Downloads/N2_master_TRIMMED.fas' contains 1
+duplicate sequence. Identical sequences do not contribute any
+information to the analysis and only slow down computation. Please
+consider removing duplicate or 'nearly' duplicate sequences, e.g. using
+https://github.com/veg/hyphy-analyses/tree/master/remove-duplicates
+prior to running selection analyses
+-------
+>Please select a tree file for the data: (`/Users/fred/Downloads/`) N2_FINAL.tree        
+/Users/fred/Downloads/N2_FINAL.tree
+N2_FINAL.tree
+>Loaded a multiple sequence alignment with **620** sequences, **1238** codons, and **1** partitions from `/Users/fred/Downloads/N2_master_TRIMMED.fas`
+####Choose the set of branches to test for selection
+1. [**All**] Include all branches in the analysis
+2. [**Internal**] Include all internal branches in the analysis
+3. [**Leaves**] Include all leaf branches in the analysis
+4. [**Unlabeled branches**] Set of 1237 unlabeled branches
+>Please choose an option (or press q to cancel selection):1
+####Use synonymous rate variation? Strongly recommended YES for selection inference.
+1. [**Yes**] [Recommended] Consider synonymous rate variation (dS varies across sites).
+2. [**No**] Ignore synonymous rate variation (dS := 1 at each site).
+>Please choose an option (or press q to cancel selection):1
+####Include support for multiple nucleotide substitutions
+1. [**Double**] Include branch-specific rates for double nucleotide substitutions
+2. [**Double+Triple**] Include branch-specific rates for double and triple nucleotide substitutions
+3. [**None**] [Default] Use standard models which permit only single nucleotide changes to occur instantly
+>Please choose an option (or press q to cancel selection):3
+>Select the p-value threshold to use when testing for selection (permissible range = [0,1], default value = 0.1): 0.1
+####Compute profile likelihood intervals for site-level dN/dS
+1. [**Yes**] Compute profile likelihood confidence intervals for dN/dS at each site (~2x slower).
+2. [**No**] [Default] Do not compute likelihood confidence intervals
+>Please choose an option (or press q to cancel selection):2
+Only analyze sites whose 1-based indices match the following list (null to skip) : null
+For sites whose 1-based indices match the following list, write out likelihood function snapshots (null string to skip) : null string
+>[Advanced setting, will result in MUCH SLOWER run time] Perform parametric bootstrap resampling to derive site-level null LRT distributions up to this many replicates per site. Recommended use for small to medium (<30 sequences) datasets (permissible range = [0,1000], default value = 50, integer): 50
+>Save the resulting JSON file to (`/Users/fred/Downloads/`) FEL_results.json
+### Branches to include in the FEL analysis
+Selected 1237 branches to include in FEL calculations: `seq448, seq366, seq414, seq27, seq391, Node8, Node6, seq96, seq430, Node11, Node5, Node3, Node1, seq514, seq420, seq213, seq266, Node22, Node20, seq271, seq402, seq443, Node28, Node26, seq293, Node25, Node19, seq55, seq579, Node34, seq455, seq194, seq107, seq219, Node42, Node40, Node38, seq305, seq582, Node45, Node37, Node33, seq355, seq508, Node50, seq502, seq104, seq159, Node55, Node53, Node49, seq115, seq178, seq287, Node64, Node62, seq491, seq585, Node67, Node61, seq174, seq316, seq441, Node79, seq286, seq202, seq372, Node91, seq396, seq490, seq125, Node100, seq77, seq413, Node105, seq390, seq187, Node108, Node104, seq608, seq207, seq578, Node114, Node112, seq384, seq453, Node117, Node111, Node103, Node99, Node97, seq601, seq20, Node120, Node96, seq30, Node95, seq57, seq614, Node124, Node94, Node90, seq418, Node89, seq435, seq49, seq169, Node131, Node129, seq298, Node128, Node88, Node86, seq101, Node85, seq276, seq303, seq429, Node139, seq67, seq83, Node142, Node138, Node136, Node84, seq88, seq292, seq119, seq181, Node152, Node150, seq496, seq594, Node155, Node149, Node147, seq108, seq163, Node159, seq513, seq43, seq212, seq70, Node168, Node166, Node164, seq505, Node163, seq37, seq95, Node172, Node162, Node158, Node146, seq379, seq528, seq136, seq25, Node179, Node177, Node175, Node145, Node83, seq360, seq367, seq157, seq133, seq472, Node190, Node188, Node186, Node184, seq519, seq586, seq113, seq460, Node199, Node197, seq222, seq310, Node203, seq61, seq191, Node206, Node202, Node196, Node194, seq407, seq447, Node210, seq218, seq425, Node213, Node209, Node193, Node183, seq270, seq15, seq466, Node218, Node216, Node182, Node82, Node78, Node76, seq199, seq267, seq171, seq438, Node231, seq463, seq32, seq204, Node239, seq93, Node238, seq313, Node237, Node235, seq363, seq126, seq155, seq469, Node249, Node247, Node245, seq86, seq492, seq589, seq177, seq117, seq289, Node261, Node259, Node257, Node255, Node253, seq487, seq64, seq17, Node274, Node272, seq449, Node271, seq97, seq416, seq28, seq393, Node285, Node283, seq432, Node282, Node280, seq369, Node279, seq382, seq522, Node290, Node278, Node270, seq301, seq454, Node293, Node269, seq58, seq581, Node297, seq220, seq112, seq196, Node303, Node301, seq457, seq306, seq596, Node308, Node306, Node300, Node296, Node268, seq273, seq404, seq444, Node316, Node314, seq422, seq11, seq21, seq279, Node323, Node321, Node319, Node313, seq295, Node312, seq375, seq80, seq410, seq73, seq605, Node336, Node334, Node332, seq283, Node331, Node329, seq51, Node328, seq121, seq185, seq602, Node343, Node341, Node327, Node311, Node267, seq516, Node266, seq46, seq166, Node349, seq387, seq399, Node352, Node348, seq507, seq102, seq161, Node358, seq510, seq357, seq501, seq617, Node366, seq190, seq40, seq210, Node372, Node370, seq69, seq498, Node375, Node369, Node365, Node363, Node361, Node357, Node355, Node347, Node265, seq215, seq479, seq611, seq134, seq529, Node384, Node382, Node380, Node378, Node264, Node252, Node244, Node234, Node230, Node228, seq575, Node227, Node225, seq484, Node224, seq480, Node223, seq483, seq349, seq570, seq474, seq264, seq6, seq332, seq538, Node411, Node409, seq238, seq330, Node415, seq254, seq242, seq145, Node421, Node419, seq328, Node418, Node414, Node408, Node406, Node404, seq7, seq234, seq248, seq540, Node431, Node429, seq151, seq232, Node435, seq230, seq592, Node438, Node434, Node428, seq139, seq597, seq326, seq568, Node449, Node447, seq240, seq476, Node454, seq246, seq550, Node457, Node453, seq546, Node452, Node446, seq340, seq260, seq236, Node464, Node462, seq262, seq318, Node468, seq536, Node467, Node461, Node445, seq336, seq324, seq5, seq141, seq255, seq346, seq554, Node485, seq322, seq562, Node488, Node484, Node482, Node480, Node478, Node476, Node474, seq320, seq258, seq227, seq147, Node495, Node493, Node491, Node473, seq552, Node472, Node444, seq149, seq250, seq348, seq143, seq556, Node505, Node503, Node501, Node499, Node443, Node441, Node427, Node425, Node403, seq534, seq544, seq338, seq566, Node513, Node511, Node509, seq532, seq341, seq344, seq252, seq547, seq564, seq244, seq352, Node528, Node526, Node524, Node522, Node520, Node518, Node516, Node508, Node402, Node400, seq572, seq334, seq354, Node533, Node531, Node399, seq542, Node398, seq560, Node397, seq558, Node396, Node394, seq571, seq333, seq353, Node543, Node541, seq263, seq335, Node553, seq345, seq553, Node560, seq561, seq321, Node563, Node559, seq256, Node558, seq4, Node557, seq323, seq140, Node568, Node556, Node552, seq257, seq319, seq146, seq228, Node576, Node574, Node572, seq233, seq595, seq325, seq567, Node586, Node584, seq261, seq317, Node589, Node583, Node581, seq235, seq545, seq239, seq475, Node601, seq245, seq549, Node604, Node600, Node598, seq551, Node597, seq259, Node596, seq249, seq347, seq142, seq555, Node614, Node612, seq148, Node611, Node609, Node595, seq339, Node594, Node592, Node580, seq535, Node579, Node571, Node551, seq533, seq543, seq337, seq565, Node625, Node623, Node621, seq8, Node620, Node550, seq138, Node549, seq569, Node548, seq559, Node547, seq541, Node546, Node540, seq343, seq251, seq548, seq243, seq351, seq563, Node642, Node640, Node638, Node636, Node634, seq342, seq223, seq473, Node648, Node646, seq531, seq224, seq226, seq225, Node656, Node654, Node652, seq144, seq253, seq241, Node663, seq331, seq537, Node667, seq327, seq237, seq329, Node672, Node670, Node666, Node662, Node660, seq247, seq539, Node676, seq150, seq231, seq350, Node682, Node680, seq590, seq229, seq557, Node687, Node685, Node679, Node675, Node659, Node651, Node645, Node633, Node539, Node393, Node391, seq315, seq94, seq365, seq471, seq129, seq154, Node701, Node699, Node697, Node695, seq376, seq489, seq619, seq42, seq192, seq71, Node721, Node719, Node717, seq82, Node716, seq66, Node715, Node713, Node711, seq406, seq446, Node726, Node710, seq518, seq304, seq275, seq309, seq383, seq524, Node744, seq297, Node743, Node741, seq123, seq100, seq31, seq394, Node753, Node751, seq434, seq3, Node758, seq412, Node757, seq209, Node756, Node750, Node748, Node740, seq75, seq606, Node764, seq452, Node763, Node739, seq285, seq419, Node768, Node738, seq18, seq280, Node771, Node737, seq13, seq54, Node774, Node736, Node734, seq371, Node733, Node731, Node729, Node709, seq459, seq584, Node780, seq111, seq221, Node783, Node779, seq59, Node778, Node708, seq2, seq1, Node787, Node707, seq359, seq47, seq168, Node793, seq389, seq401, Node796, Node792, Node790, Node706, seq89, seq291, seq118, seq179, Node804, seq495, seq593, Node807, Node803, Node801, Node799, Node705, seq175, seq440, Node812, seq465, seq506, Node815, Node811, seq268, Node810, Node704, Node694, seq35, seq512, seq105, seq162, Node825, Node823, Node821, seq216, seq424, Node829, seq613, seq137, seq530, Node834, Node832, Node828, Node820, seq201, seq577, Node837, Node819, Node693, Node691, seq493, seq85, seq478, seq203, seq462, seq33, seq311, Node853, Node851, Node849, Node847, seq172, seq437, Node857, seq265, seq214, seq131, seq526, Node864, Node862, Node860, Node856, Node846, seq91, seq574, seq56, seq580, Node875, seq456, seq307, seq583, Node881, Node879, seq109, seq193, Node884, Node878, Node874, seq486, seq409, seq74, seq604, Node894, Node892, Node890, seq23, seq277, Node898, seq610, Node897, Node889, seq374, seq197, seq450, Node906, Node904, seq52, seq385, seq398, Node914, seq45, seq165, Node917, Node913, seq294, seq380, seq520, Node922, Node920, Node912, seq368, seq184, seq599, Node928, seq26, seq392, Node934, seq282, seq415, Node937, Node933, seq98, Node932, seq431, Node931, Node927, Node925, Node911, Node909, Node903, seq300, seq427, Node943, seq62, seq616, seq182, seq39, seq211, seq500, Node956, Node954, Node952, Node950, Node948, seq78, Node947, seq16, Node946, Node942, Node902, Node888, seq515, seq421, seq10, seq122, Node966, seq272, seq403, seq442, Node972, Node970, seq152, Node969, Node965, Node963, Node961, Node887, Node873, seq356, seq503, seq509, seq103, seq158, Node982, Node980, Node978, Node976, Node872, Node870, seq362, seq128, seq468, Node987, Node985, Node869, Node867, Node845, Node843, Node841, seq587, seq176, seq114, seq288, Node994, Node992, Node990, Node840, Node690, Node390, Node222, seq290, seq116, seq180, Node1003, Node1001, seq87, seq494, seq591, Node1008, Node1006, Node1000, seq173, seq439, Node1013, seq314, seq517, Node1017, seq504, seq405, seq445, Node1024, seq458, seq110, seq195, Node1030, Node1028, seq308, seq588, Node1033, Node1027, Node1023, Node1021, seq364, seq470, seq130, seq156, Node1041, Node1039, Node1037, seq411, seq76, seq607, Node1049, Node1047, seq423, seq217, Node1052, Node1046, seq377, seq612, seq135, seq527, Node1059, Node1057, Node1055, Node1045, seq481, seq106, seq160, Node1064, Node1062, Node1044, Node1036, Node1020, Node1016, Node1012, seq65, seq274, Node1070, seq302, seq428, Node1073, Node1069, seq12, seq600, seq186, Node1083, Node1081, seq370, Node1080, seq29, seq395, Node1090, seq284, seq417, Node1093, Node1089, seq99, Node1088, seq433, Node1087, Node1079, seq48, seq167, Node1100, seq388, seq400, Node1103, Node1099, seq60, seq381, seq523, Node1108, Node1106, Node1098, Node1078, seq200, seq488, seq189, seq41, seq618, Node1118, Node1116, Node1114, Node1112, seq19, seq451, Node1121, Node1111, Node1077, seq206, seq24, Node1126, seq124, Node1125, seq53, seq81, Node1130, Node1124, Node1076, Node1068, seq358, seq511, Node1134, seq296, seq36, seq92, Node1139, Node1137, Node1133, Node1067, Node1011, Node999, seq269, seq576, Node1142, Node998, seq464, Node997, Node221, Node75, seq482, Node74, seq461, Node73, seq312, Node72, seq436, seq198, seq573, Node1152, Node1150, seq170, Node1149, Node71, seq34, seq620, Node1158, seq90, Node1157, seq361, seq127, seq153, Node1165, seq84, seq467, Node1168, Node1164, Node1162, Node1156, Node70, Node60, seq477, seq525, seq132, seq609, Node1175, Node1173, Node1171, Node59, seq408, seq72, seq79, seq603, Node1184, Node1182, Node1180, seq63, seq485, Node1188, seq281, seq22, seq278, Node1195, Node1193, seq188, seq497, seq615, seq499, Node1203, Node1201, Node1199, seq68, seq38, seq208, Node1208, Node1206, Node1198, Node1192, seq373, Node1191, Node1187, Node1179, seq205, seq50, seq183, seq598, Node1217, seq9, seq120, Node1220, Node1216, Node1214, Node1212, Node1178, Node58, Node48, Node32, Node18, Node16, seq14, seq299, seq426, Node1225, Node1223, Node15, seq378, seq521, Node1228, Node14, seq44, seq164, Node1232, seq386, seq397, Node1235, Node1231`
+####Optimization precision settings for preliminary fits
+1. [**standard**] [Default] Use standard optimization settings.
+2. [**reduced**] Cruder optimizations settings for faster fitting of preliminary models
+>Please choose an option (or press q to cancel selection):1
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+>Use/Save parameter estimates from 'initial-guess' model fits (`/Users/fred/Downloads/`) FEL_results.json
+####Reduce zero-length branches
+1. [**Yes**] Automatically delete internal zero-length branches for computational efficiency (will not affect results otherwise)
+2. [**Constrain**] Keep zero-length branches, but constrain their values to 0
+3. [**No**] Keep all branches
+>Please choose an option (or press q to cancel selection):
+1. [**Yes**] Automatically delete internal zero-length branches for computational efficiency (will not affect results otherwise)
+2. [**Constrain**] Keep zero-length branches, but constrain their values to 0
+3. [**No**] Keep all branches
+>Please choose an option (or press q to cancel selection):1
+### Deleted 106 zero-length internal branches: `Node1, Node1003, Node103, Node1041, Node108, Node1080, Node1083, Node1088, Node1112, Node1118, Node112, Node1121, Node1124, Node1125, Node1130, Node1182, Node1191, Node1201, Node1203, Node1206, Node1208, Node128, Node145, Node152, Node155, Node162, Node163, Node168, Node179, Node194, Node199, Node202, Node206, Node237, Node238, Node239, Node270, Node274, Node278, Node282, Node303, Node361, Node370, Node375, Node414, Node418, Node434, Node444, Node446, Node462, Node467, Node472, Node473, Node480, Node484, Node488, Node501, Node556, Node558, Node563, Node581, Node583, Node592, Node594, Node595, Node596, Node611, Node64, Node642, Node679, Node709, Node715, Node716, Node721, Node729, Node734, Node737, Node738, Node739, Node740, Node748, Node750, Node756, Node757, Node763, Node771, Node804, Node810, Node853, Node887, Node89, Node90, Node912, Node932, Node933, Node94, Node947, Node95, Node952, Node954, Node956, Node96, Node969, Node97, Node99, Node998`
+* Log(L) = -78293.82, AIC-c = 159078.99 (1245 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site) 43.793
+### Obtaining the global omega estimate based on relative GTR branch lengths and nucleotide substitution biases
+* Log(L) = -74529.22, AIC-c = 151353.88 (1146 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site) 49.764
+* non-synonymous/synonymous rate ratio for *test* =   0.2047
+####Perform branch length re-optimization under the full codon model
+1. [**Yes**] [Default] Perform branch length re-optimization under the full codon model
+2. [**No**] Skip branch length re-optimization under the full codon model (faster but less precise)
+>Please choose an option (or press q to cancel selection):1
+### Improving branch lengths, nucleotide substitution biases, and global dN/dS ratios under a full codon model
+* Log(L) = -74105.72, AIC-c = 150506.87 (1146 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site) 73.502
+* non-synonymous/synonymous rate ratio for *test* =   0.1454
+### For partition 1 these sites are significant at p <=0.1
+|     Codon      |   Partition    |     alpha      |      beta      |      LRT       |Selection detected?|
+|:--------------:|:--------------:|:--------------:|:--------------:|:--------------:|:-----------------:|
+|       15       |       1        |       98.926   |        0.000   |        3.464   |  Neg. p = 0.0980  |
+|       16       |       1        |    10000.000   |        0.030   |       25.068   |  Neg. p = 0.0196  |
+|       17       |       1        |        1.175   |        0.193   |       12.563   |  Neg. p = 0.0196  |
+|       18       |       1        |        1.011   |        0.213   |        2.457   |  Neg. p = 0.0980  |
+|       19       |       1        |        0.604   |        0.098   |        3.897   |  Neg. p = 0.0980  |
+|       21       |       1        |        2.069   |        0.260   |       11.935   |  Neg. p = 0.0196  |
+|       22       |       1        |        0.684   |        0.100   |        5.611   |  Neg. p = 0.0196  |
+|       24       |       1        |        0.955   |        0.139   |        4.579   |  Neg. p = 0.0196  |
+|       25       |       1        |        1.382   |        0.317   |        3.420   |  Neg. p = 0.0392  |
+|       28       |       1        |        1.833   |        0.101   |       25.923   |  Neg. p = 0.0196  |
+|       29       |       1        |        0.846   |        0.060   |       13.895   |  Neg. p = 0.0196  |
+|       30       |       1        |        1.072   |        0.126   |       11.308   |  Neg. p = 0.0196  |
+|       32       |       1        |        0.879   |        0.031   |       22.232   |  Neg. p = 0.0196  |
+|       35       |       1        |        0.955   |        0.333   |        5.557   |  Neg. p = 0.0392  |
+|       36       |       1        |        1.885   |        0.237   |       23.730   |  Neg. p = 0.0196  |
+|       38       |       1        |        1.373   |        0.083   |        3.252   |  Neg. p = 0.0980  |
+|       93       |       1        |        1.675   |        0.110   |       10.522   |  Neg. p = 0.0196  |
+|       94       |       1        |        1.124   |        0.065   |       16.504   |  Neg. p = 0.0196  |
+|       95       |       1        |        0.673   |        0.117   |        9.166   |  Neg. p = 0.0392  |
+|       96       |       1        |        1.052   |        0.182   |       10.265   |  Neg. p = 0.0196  |
+|       97       |       1        |        1.440   |        0.287   |       13.946   |  Neg. p = 0.0196  |
+|       98       |       1        |        0.722   |        0.169   |        6.236   |  Neg. p = 0.0392  |
+|       99       |       1        |        0.865   |        0.214   |        6.013   |  Neg. p = 0.0588  |
+|      101       |       1        |        1.232   |        0.339   |        6.935   |  Neg. p = 0.0196  |
+|      102       |       1        |        0.693   |        0.077   |       10.264   |  Neg. p = 0.0196  |
+|      103       |       1        |        0.639   |        0.132   |        4.847   |  Neg. p = 0.0588  |
+|      104       |       1        |        0.765   |        0.227   |        3.487   |  Neg. p = 0.0980  |
+|      105       |       1        |        1.457   |        0.136   |        7.416   |  Neg. p = 0.0392  |
+|      106       |       1        |        0.936   |        0.160   |        3.924   |  Neg. p = 0.0784  |
+|      107       |       1        |        1.093   |        0.133   |        6.434   |  Neg. p = 0.0392  |
+|      108       |       1        |        1.411   |        0.181   |        4.280   |  Neg. p = 0.0392  |
+|      109       |       1        |        3.154   |        0.130   |       13.329   |  Neg. p = 0.0196  |
+|      111       |       1        |        0.700   |        0.000   |        3.803   |  Neg. p = 0.0588  |
+|      114       |       1        |        1.215   |        0.093   |       19.104   |  Neg. p = 0.0196  |
+|      115       |       1        |        0.882   |        0.128   |        9.126   |  Neg. p = 0.0392  |
+|      116       |       1        |        1.211   |        0.320   |        7.549   |  Neg. p = 0.0196  |
+|      118       |       1        |        0.934   |        0.177   |       12.408   |  Neg. p = 0.0196  |
+|      120       |       1        |        1.467   |        0.187   |       20.368   |  Neg. p = 0.0196  |
+|      121       |       1        |        0.896   |        0.301   |        4.915   |  Neg. p = 0.0392  |
+|      122       |       1        |        1.405   |        0.171   |       22.969   |  Neg. p = 0.0196  |
+|      139       |       1        |        1.557   |        0.303   |       12.830   |  Neg. p = 0.0196  |
+|      140       |       1        |        0.934   |        0.320   |        5.459   |  Neg. p = 0.0588  |
+|      143       |       1        |        0.929   |        0.387   |        4.479   |  Neg. p = 0.0588  |
+|      153       |       1        |        1.274   |        0.073   |       13.439   |  Neg. p = 0.0196  |
+|      155       |       1        |        2.330   |        0.179   |        7.102   |  Neg. p = 0.0392  |
+|      156       |       1        |        1.030   |        0.056   |       10.997   |  Neg. p = 0.0196  |
+|      157       |       1        |        1.643   |        0.204   |       11.138   |  Neg. p = 0.0392  |
+|      159       |       1        |        1.058   |        0.145   |        8.240   |  Neg. p = 0.0392  |
+|      160       |       1        |        1.230   |        0.323   |        4.754   |  Neg. p = 0.0196  |
+|      161       |       1        |        1.513   |        0.176   |       11.464   |  Neg. p = 0.0196  |
+|      164       |       1        |        1.285   |        0.217   |        3.902   |  Neg. p = 0.0392  |
+|      168       |       1        |        0.952   |        0.053   |        7.376   |  Neg. p = 0.0392  |
+|      169       |       1        |        0.757   |        0.000   |        3.103   |  Neg. p = 0.0980  |
+|      171       |       1        |        2.327   |        0.000   |        8.485   |  Neg. p = 0.0196  |
+|      173       |       1        |        0.972   |        0.000   |        3.195   |  Neg. p = 0.0980  |
+|      174       |       1        |        2.761   |        0.000   |       10.117   |  Neg. p = 0.0196  |
+|      175       |       1        |        2.032   |        0.000   |        7.729   |  Neg. p = 0.0196  |
+|      182       |       1        |        1.089   |        0.000   |        5.142   |  Neg. p = 0.0392  |
+|      184       |       1        |        1.233   |        0.000   |        6.252   |  Neg. p = 0.0784  |
+|      187       |       1        |        1.501   |        0.065   |        9.233   |  Neg. p = 0.0196  |
+|      188       |       1        |        1.184   |        0.140   |        7.137   |  Neg. p = 0.0196  |
+|      189       |       1        |        1.050   |        0.116   |       16.049   |  Neg. p = 0.0196  |
+|      191       |       1        |        0.988   |        0.280   |        7.252   |  Neg. p = 0.0392  |
+|      193       |       1        |        0.970   |        0.150   |       13.935   |  Neg. p = 0.0196  |
+|      194       |       1        |        0.935   |        0.105   |       16.802   |  Neg. p = 0.0196  |
+|      195       |       1        |        1.151   |        0.137   |       21.083   |  Neg. p = 0.0196  |
+|      198       |       1        |        1.023   |        0.186   |       12.722   |  Neg. p = 0.0196  |
+|      199       |       1        |        0.673   |        0.155   |        7.591   |  Neg. p = 0.0196  |
+|      200       |       1        |        1.411   |        0.309   |       15.288   |  Neg. p = 0.0196  |
+|      201       |       1        |        1.019   |        0.120   |       18.017   |  Neg. p = 0.0196  |
+|      204       |       1        |        1.319   |        0.114   |       25.997   |  Neg. p = 0.0196  |
+|      205       |       1        |        0.605   |        0.170   |        6.191   |  Neg. p = 0.0196  |
+|      206       |       1        |        1.143   |        0.220   |       12.721   |  Neg. p = 0.0196  |
+|      209       |       1        |        2.689   |        0.449   |        5.599   |  Neg. p = 0.0392  |
+|      210       |       1        |        1.343   |        0.000   |       14.238   |  Neg. p = 0.0196  |
+|      211       |       1        |        0.546   |        0.026   |        3.075   |  Neg. p = 0.0588  |
+|      212       |       1        |        2.095   |        0.018   |       17.307   |  Neg. p = 0.0196  |
+|      213       |       1        |        1.130   |        0.066   |        7.925   |  Neg. p = 0.0196  |
+|      215       |       1        |        4.211   |        0.176   |       13.866   |  Neg. p = 0.0196  |
+|      217       |       1        |        0.667   |        0.010   |        7.646   |  Neg. p = 0.0392  |
+|      218       |       1        |        2.091   |        0.107   |       19.222   |  Neg. p = 0.0196  |
+|      219       |       1        |        1.888   |        0.089   |       13.819   |  Neg. p = 0.0196  |
+|      220       |       1        |        2.120   |        0.272   |       24.404   |  Neg. p = 0.0196  |
+|      221       |       1        |        1.441   |        0.092   |       24.255   |  Neg. p = 0.0196  |
+|      223       |       1        |        1.057   |        0.197   |        9.987   |  Neg. p = 0.0196  |
+|      225       |       1        |        0.675   |        0.155   |        4.752   |  Neg. p = 0.0784  |
+|      226       |       1        |        1.393   |        0.231   |        7.969   |  Neg. p = 0.0196  |
+|      227       |       1        |        0.821   |        0.216   |        5.313   |  Neg. p = 0.0784  |
+|      228       |       1        |        1.782   |        0.232   |       21.997   |  Neg. p = 0.0196  |
+|      230       |       1        |        1.246   |        0.142   |       15.060   |  Neg. p = 0.0196  |
+|      231       |       1        |        2.088   |        0.060   |       37.336   |  Neg. p = 0.0196  |
+|      233       |       1        |        0.672   |        0.086   |        7.889   |  Neg. p = 0.0196  |
+|      234       |       1        |        1.235   |        0.072   |       19.834   |  Neg. p = 0.0196  |
+|      235       |       1        |        1.037   |        0.122   |        8.287   |  Neg. p = 0.0196  |
+|      236       |       1        |        0.997   |        0.155   |        5.497   |  Neg. p = 0.0196  |
+|      237       |       1        |        1.041   |        0.101   |       13.981   |  Neg. p = 0.0196  |
+|      238       |       1        |        2.052   |        0.037   |       43.902   |  Neg. p = 0.0196  |
+|      240       |       1        |        0.857   |        0.267   |        3.888   |  Neg. p = 0.0392  |
+|      241       |       1        |        1.422   |        0.271   |       10.129   |  Neg. p = 0.0196  |
+|      242       |       1        |        1.371   |        0.130   |       14.075   |  Neg. p = 0.0196  |
+|      243       |       1        |        1.037   |        0.296   |        5.420   |  Neg. p = 0.0392  |
+|      244       |       1        |        1.237   |        0.250   |       10.203   |  Neg. p = 0.0196  |
+|      245       |       1        |        0.991   |        0.142   |       10.812   |  Neg. p = 0.0196  |
+|      246       |       1        |        0.586   |        0.163   |        4.321   |  Neg. p = 0.0196  |
+|      248       |       1        |        0.915   |        0.107   |       13.524   |  Neg. p = 0.0196  |
+|      249       |       1        |        0.803   |        0.034   |       20.806   |  Neg. p = 0.0196  |
+|      250       |       1        |        1.436   |        0.182   |       20.131   |  Neg. p = 0.0196  |
+|      251       |       1        |        1.252   |        0.215   |       11.701   |  Neg. p = 0.0196  |
+|      252       |       1        |        0.395   |        0.055   |        3.104   |  Neg. p = 0.0588  |
+|      253       |       1        |        0.845   |        0.144   |        8.930   |  Neg. p = 0.0196  |
+|      254       |       1        |        1.109   |        0.294   |        5.529   |  Neg. p = 0.0196  |
+|      255       |       1        |        2.031   |        0.127   |       18.901   |  Neg. p = 0.0196  |
+|      278       |       1        |        1.468   |        0.124   |       28.206   |  Neg. p = 0.0196  |
+|      279       |       1        |        1.420   |        0.126   |       28.522   |  Neg. p = 0.0196  |
+|      280       |       1        |        0.726   |        0.310   |        3.199   |  Neg. p = 0.0980  |
+|      281       |       1        |        1.499   |        0.058   |       29.984   |  Neg. p = 0.0196  |
+|      282       |       1        |        1.339   |        0.079   |       29.106   |  Neg. p = 0.0196  |
+|      283       |       1        |        0.496   |        0.115   |        6.054   |  Neg. p = 0.0784  |
+|      285       |       1        |        1.368   |        0.315   |       11.016   |  Neg. p = 0.0196  |
+|      286       |       1        |        0.971   |        0.031   |       24.638   |  Neg. p = 0.0196  |
+|      287       |       1        |        1.105   |        0.128   |       18.475   |  Neg. p = 0.0196  |
+|      288       |       1        |        1.449   |        0.090   |       35.410   |  Neg. p = 0.0196  |
+|      289       |       1        |        1.222   |        0.066   |       28.454   |  Neg. p = 0.0196  |
+|      290       |       1        |        0.650   |        0.164   |        5.301   |  Neg. p = 0.0392  |
+|      291       |       1        |        1.356   |        0.066   |       28.579   |  Neg. p = 0.0196  |
+|      292       |       1        |        0.695   |        0.031   |       19.938   |  Neg. p = 0.0196  |
+|      293       |       1        |        0.320   |        0.062   |        2.454   |  Neg. p = 0.0980  |
+|      294       |       1        |        1.038   |        0.154   |        8.487   |  Neg. p = 0.0196  |
+|      295       |       1        |        1.296   |        0.137   |       13.923   |  Neg. p = 0.0196  |
+|      297       |       1        |        0.874   |        0.166   |        6.065   |  Neg. p = 0.0196  |
+|      298       |       1        |        1.140   |        0.209   |       11.738   |  Neg. p = 0.0196  |
+|      299       |       1        |        1.049   |        0.092   |       17.850   |  Neg. p = 0.0196  |
+|      300       |       1        |        1.105   |        0.089   |       20.579   |  Neg. p = 0.0196  |
+|      301       |       1        |        1.273   |        0.122   |       23.650   |  Neg. p = 0.0196  |
+|      302       |       1        |        0.843   |        0.266   |        5.824   |  Neg. p = 0.0588  |
+|      303       |       1        |        1.202   |        0.166   |       18.123   |  Neg. p = 0.0196  |
+|      304       |       1        |        0.805   |        0.076   |       15.122   |  Neg. p = 0.0196  |
+|      306       |       1        |        1.789   |        0.152   |        4.484   |  Neg. p = 0.0392  |
+|      314       |       1        |        1.667   |        0.122   |        6.181   |  Neg. p = 0.0588  |
+|      315       |       1        |        0.599   |        0.052   |        5.492   |  Neg. p = 0.0588  |
+|      316       |       1        |        0.772   |        0.026   |        6.568   |  Neg. p = 0.0196  |
+|      317       |       1        |        1.428   |        0.161   |        6.034   |  Neg. p = 0.0196  |
+|      318       |       1        |       16.193   |        0.209   |        8.346   |  Neg. p = 0.0392  |
+|      322       |       1        |        1.087   |        0.196   |        9.014   |  Neg. p = 0.0196  |
+|      323       |       1        |        0.782   |        0.278   |        3.201   |  Neg. p = 0.0980  |
+|      324       |       1        |        0.656   |        0.010   |        9.806   |  Neg. p = 0.0196  |
+|      325       |       1        |        0.547   |        0.101   |        6.102   |  Neg. p = 0.0392  |
+|      328       |       1        |        0.515   |        0.111   |        5.960   |  Neg. p = 0.0196  |
+|      329       |       1        |        1.316   |        0.123   |       16.628   |  Neg. p = 0.0196  |
+|      330       |       1        |        0.725   |        0.095   |       10.556   |  Neg. p = 0.0196  |
+|      331       |       1        |        0.532   |        0.000   |        2.699   |  Neg. p = 0.0980  |
+|      333       |       1        |        1.105   |        0.133   |       17.105   |  Neg. p = 0.0196  |
+|      334       |       1        |        1.076   |        0.151   |       16.167   |  Neg. p = 0.0196  |
+|      335       |       1        |        0.741   |        0.186   |        6.385   |  Neg. p = 0.0392  |
+|      336       |       1        |        1.141   |        0.078   |       24.776   |  Neg. p = 0.0196  |
+|      354       |       1        |        0.706   |        0.199   |        5.587   |  Neg. p = 0.0392  |
+|      355       |       1        |        1.100   |        0.112   |       18.436   |  Neg. p = 0.0196  |
+|      357       |       1        |        0.880   |        0.126   |       11.688   |  Neg. p = 0.0196  |
+|      358       |       1        |        1.415   |        0.136   |       27.734   |  Neg. p = 0.0196  |
+|      360       |       1        |        1.390   |        0.090   |       22.462   |  Neg. p = 0.0196  |
+|      361       |       1        |        1.183   |        0.088   |       25.938   |  Neg. p = 0.0196  |
+|      362       |       1        |        1.107   |        0.069   |       23.457   |  Neg. p = 0.0196  |
+|      363       |       1        |        1.657   |        0.171   |       28.787   |  Neg. p = 0.0196  |
+|      364       |       1        |        1.000   |        0.118   |       18.486   |  Neg. p = 0.0196  |
+|      365       |       1        |        1.081   |        0.136   |       19.366   |  Neg. p = 0.0196  |
+|      366       |       1        |        1.250   |        0.186   |       15.195   |  Neg. p = 0.0196  |
+|      367       |       1        |        0.904   |        0.119   |       13.528   |  Neg. p = 0.0196  |
+|      369       |       1        |        0.435   |        0.097   |        5.410   |  Neg. p = 0.0392  |
+|      370       |       1        |        1.006   |        0.077   |       16.075   |  Neg. p = 0.0196  |
+|      371       |       1        |        1.105   |        0.124   |       16.842   |  Neg. p = 0.0196  |
+|      372       |       1        |        0.608   |        0.091   |       11.146   |  Neg. p = 0.0196  |
+|      373       |       1        |        1.519   |        0.185   |       22.243   |  Neg. p = 0.0196  |
+|      374       |       1        |        1.487   |        0.080   |       13.853   |  Neg. p = 0.0196  |
+|      376       |       1        |        1.484   |        0.152   |        6.778   |  Neg. p = 0.0588  |
+|      377       |       1        |        2.682   |        0.155   |       22.256   |  Neg. p = 0.0196  |
+|      379       |       1        |        2.005   |        0.269   |        6.709   |  Neg. p = 0.0196  |
+|      380       |       1        |        3.333   |        0.167   |       28.123   |  Neg. p = 0.0196  |
+|      381       |       1        |        2.498   |        0.194   |       15.977   |  Neg. p = 0.0196  |
+|      384       |       1        |        1.603   |        0.189   |        4.206   |  Neg. p = 0.0392  |
+|      386       |       1        |        2.545   |        0.197   |       13.334   |  Neg. p = 0.0196  |
+|      387       |       1        |        3.344   |        0.095   |       14.298   |  Neg. p = 0.0196  |
+|      390       |       1        |        1.153   |        0.102   |        8.194   |  Neg. p = 0.0196  |
+|      391       |       1        |        0.952   |        0.077   |        4.539   |  Neg. p = 0.0588  |
+|      393       |       1        |        1.479   |        0.022   |       12.183   |  Neg. p = 0.0196  |
+|      394       |       1        |        2.410   |        0.163   |       12.681   |  Neg. p = 0.0196  |
+|      395       |       1        |        0.989   |        0.000   |       15.579   |  Neg. p = 0.0196  |
+|      397       |       1        |        1.130   |        0.185   |        4.709   |  Neg. p = 0.0196  |
+|      399       |       1        |        0.799   |        0.091   |        5.164   |  Neg. p = 0.0784  |
+|      400       |       1        |        0.591   |        0.062   |        8.768   |  Neg. p = 0.0196  |
+|      401       |       1        |        1.378   |        0.076   |       22.930   |  Neg. p = 0.0196  |
+|      402       |       1        |        1.159   |        0.101   |       11.704   |  Neg. p = 0.0196  |
+|      403       |       1        |        0.768   |        0.115   |       10.053   |  Neg. p = 0.0196  |
+|      404       |       1        |        1.514   |        0.074   |       30.386   |  Neg. p = 0.0196  |
+|      405       |       1        |        1.074   |        0.152   |       13.774   |  Neg. p = 0.0196  |
+|      406       |       1        |        1.232   |        0.087   |       21.802   |  Neg. p = 0.0196  |
+|      407       |       1        |        1.218   |        0.099   |       14.075   |  Neg. p = 0.0196  |
+|      409       |       1        |        0.972   |        0.105   |       11.214   |  Neg. p = 0.0196  |
+|      410       |       1        |        1.607   |        0.363   |       14.150   |  Neg. p = 0.0196  |
+|      411       |       1        |        1.393   |        0.116   |       24.343   |  Neg. p = 0.0196  |
+|      439       |       1        |        1.238   |        0.252   |       13.531   |  Neg. p = 0.0196  |
+|      443       |       1        |        1.781   |        0.174   |       28.396   |  Neg. p = 0.0196  |
+|      444       |       1        |        0.648   |        0.205   |        5.427   |  Neg. p = 0.0196  |
+|      447       |       1        |        1.305   |        0.199   |       15.492   |  Neg. p = 0.0196  |
+|      448       |       1        |        1.900   |        0.365   |       14.628   |  Neg. p = 0.0196  |
+|      454       |       1        |        0.337   |        0.000   |        2.749   |  Neg. p = 0.0784  |
+|      456       |       1        |        1.911   |        0.000   |       11.602   |  Neg. p = 0.0196  |
+|      457       |       1        |        0.513   |        0.000   |        4.296   |  Neg. p = 0.0784  |
+|      459       |       1        |        0.468   |        0.109   |        6.643   |  Neg. p = 0.0392  |
+|      460       |       1        |        1.474   |        0.071   |       32.255   |  Neg. p = 0.0196  |
+|      461       |       1        |        0.720   |        0.032   |       24.388   |  Neg. p = 0.0196  |
+|      462       |       1        |        0.962   |        0.089   |       17.750   |  Neg. p = 0.0196  |
+|      463       |       1        |        1.183   |        0.275   |       11.771   |  Neg. p = 0.0196  |
+|      464       |       1        |        0.666   |        0.084   |       13.001   |  Neg. p = 0.0196  |
+|      465       |       1        |        1.470   |        0.286   |       14.524   |  Neg. p = 0.0196  |
+|      466       |       1        |        0.511   |        0.131   |        4.050   |  Neg. p = 0.0196  |
+|      467       |       1        |        0.970   |        0.036   |        8.350   |  Neg. p = 0.0392  |
+|      468       |       1        |        4.122   |        0.092   |       22.617   |  Neg. p = 0.0196  |
+|      469       |       1        |        0.911   |        0.069   |        6.213   |  Neg. p = 0.0196  |
+|      470       |       1        |        1.043   |        0.083   |       20.851   |  Neg. p = 0.0196  |
+|      471       |       1        |        1.196   |        0.409   |        6.649   |  Neg. p = 0.0196  |
+|      472       |       1        |        1.233   |        0.182   |       17.103   |  Neg. p = 0.0196  |
+|      473       |       1        |        1.293   |        0.056   |       29.675   |  Neg. p = 0.0196  |
+|      475       |       1        |        0.684   |        0.056   |       18.211   |  Neg. p = 0.0196  |
+|      476       |       1        |        0.893   |        0.239   |        6.391   |  Neg. p = 0.0392  |
+|      477       |       1        |        1.637   |        0.445   |       10.826   |  Neg. p = 0.0196  |
+|      492       |       1        |        2.161   |        0.239   |       11.595   |  Neg. p = 0.0196  |
+|      496       |       1        |        0.915   |        0.087   |        6.136   |  Neg. p = 0.0392  |
+|      498       |       1        |        1.269   |        0.092   |        9.447   |  Neg. p = 0.0196  |
+|      499       |       1        |        0.693   |        0.049   |        6.089   |  Neg. p = 0.0588  |
+|      500       |       1        |        1.075   |        0.036   |       13.991   |  Neg. p = 0.0196  |
+|      501       |       1        |        0.740   |        0.056   |        4.473   |  Neg. p = 0.0784  |
+|      502       |       1        |        1.009   |        0.040   |       13.998   |  Neg. p = 0.0196  |
+|      503       |       1        |        1.324   |        0.096   |        6.557   |  Neg. p = 0.0392  |
+|      504       |       1        |        1.903   |        0.437   |        9.301   |  Neg. p = 0.0392  |
+|      505       |       1        |        1.558   |        0.288   |        9.003   |  Neg. p = 0.0196  |
+|      506       |       1        |        1.624   |        0.305   |       13.208   |  Neg. p = 0.0196  |
+|      507       |       1        |        1.083   |        0.360   |        3.543   |  Neg. p = 0.0980  |
+|      511       |       1        |        1.154   |        0.033   |       24.266   |  Neg. p = 0.0196  |
+|      512       |       1        |        1.420   |        0.033   |       32.190   |  Neg. p = 0.0196  |
+|      513       |       1        |        1.189   |        0.062   |       16.216   |  Neg. p = 0.0196  |
+|      514       |       1        |        1.012   |        0.079   |       12.282   |  Neg. p = 0.0196  |
+|      515       |       1        |        0.747   |        0.224   |        3.654   |  Neg. p = 0.0980  |
+|      516       |       1        |        1.270   |        0.157   |        5.504   |  Neg. p = 0.0392  |
+|      517       |       1        |        0.938   |        0.111   |       10.038   |  Neg. p = 0.0196  |
+|      518       |       1        |        1.178   |        0.095   |       12.215   |  Neg. p = 0.0196  |
+|      520       |       1        |        1.259   |        0.054   |       32.364   |  Neg. p = 0.0196  |
+|      521       |       1        |        0.671   |        0.064   |       10.797   |  Neg. p = 0.0196  |
+|      523       |       1        |        1.032   |        0.102   |       17.569   |  Neg. p = 0.0196  |
+|      551       |       1        |        1.442   |        0.000   |       11.731   |  Neg. p = 0.0196  |
+|      552       |       1        |        1.491   |        0.059   |       24.593   |  Neg. p = 0.0196  |
+|      553       |       1        |        1.583   |        0.083   |       32.282   |  Neg. p = 0.0196  |
+|      554       |       1        |        0.535   |        0.069   |        7.633   |  Neg. p = 0.0196  |
+|      555       |       1        |        0.439   |        0.128   |        4.098   |  Neg. p = 0.0588  |
+|      556       |       1        |        1.609   |        0.057   |       43.215   |  Neg. p = 0.0196  |
+|      557       |       1        |        1.205   |        0.042   |       35.198   |  Neg. p = 0.0196  |
+|      558       |       1        |        1.771   |        0.057   |       50.051   |  Neg. p = 0.0196  |
+|      559       |       1        |        0.979   |        0.071   |       18.562   |  Neg. p = 0.0196  |
+|      560       |       1        |        0.972   |        0.478   |        2.848   |  Neg. p = 0.0980  |
+|      561       |       1        |        1.555   |        0.077   |       39.221   |  Neg. p = 0.0196  |
+|      562       |       1        |        1.458   |        0.172   |       16.491   |  Neg. p = 0.0196  |
+|      564       |       1        |        1.940   |        0.046   |       63.236   |  Neg. p = 0.0196  |
+|      565       |       1        |        1.199   |        0.088   |       19.717   |  Neg. p = 0.0196  |
+|      566       |       1        |        0.886   |        0.181   |        7.640   |  Neg. p = 0.0196  |
+|      567       |       1        |        1.196   |        0.409   |        5.768   |  Neg. p = 0.0392  |
+|      568       |       1        |        0.615   |        0.173   |        5.122   |  Neg. p = 0.0784  |
+|      569       |       1        |        0.743   |        0.134   |        9.991   |  Neg. p = 0.0196  |
+|      570       |       1        |        1.588   |        0.233   |       17.848   |  Neg. p = 0.0196  |
+|      571       |       1        |        0.888   |        0.293   |        6.088   |  Neg. p = 0.0392  |
+|      572       |       1        |        1.370   |        0.046   |       38.709   |  Neg. p = 0.0196  |
+|      573       |       1        |        0.984   |        0.049   |       26.230   |  Neg. p = 0.0196  |
+|      574       |       1        |        1.636   |        0.366   |       15.845   |  Neg. p = 0.0196  |
+|      575       |       1        |        0.892   |        0.092   |       15.579   |  Neg. p = 0.0196  |
+|      576       |       1        |        1.367   |        0.373   |        8.135   |  Neg. p = 0.0196  |
+|      578       |       1        |        1.524   |        0.052   |       42.204   |  Neg. p = 0.0196  |
+|      579       |       1        |        0.880   |        0.218   |        6.795   |  Neg. p = 0.0392  |
+|      580       |       1        |        1.309   |        0.191   |       21.036   |  Neg. p = 0.0196  |
+|      582       |       1        |        0.912   |        0.127   |        6.054   |  Neg. p = 0.0196  |
+|      583       |       1        |        1.239   |        0.101   |       19.385   |  Neg. p = 0.0196  |
+|      584       |       1        |        1.443   |        0.094   |       31.160   |  Neg. p = 0.0196  |
+|      585       |       1        |        0.851   |        0.128   |       10.518   |  Neg. p = 0.0196  |
+|      586       |       1        |        1.255   |        0.088   |       21.876   |  Neg. p = 0.0196  |
+|      587       |       1        |        0.943   |        0.066   |       15.698   |  Neg. p = 0.0196  |
+|      588       |       1        |        1.185   |        0.200   |        8.091   |  Neg. p = 0.0196  |
+|      589       |       1        |        1.335   |        0.190   |       12.168   |  Neg. p = 0.0196  |
+|      590       |       1        |        0.646   |        0.121   |        4.090   |  Neg. p = 0.0980  |
+|      591       |       1        |        1.056   |        0.176   |        8.432   |  Neg. p = 0.0196  |
+|      592       |       1        |        2.004   |        0.032   |       42.547   |  Neg. p = 0.0196  |
+|      593       |       1        |        2.195   |        0.278   |       17.322   |  Neg. p = 0.0196  |
+|      594       |       1        |        0.836   |        0.112   |        9.868   |  Neg. p = 0.0196  |
+|      595       |       1        |        0.434   |        0.061   |        5.711   |  Neg. p = 0.0392  |
+|      596       |       1        |        0.972   |        0.114   |        8.572   |  Neg. p = 0.0196  |
+|      597       |       1        |        0.621   |        0.034   |       11.903   |  Neg. p = 0.0196  |
+|      598       |       1        |        0.797   |        0.074   |       11.223   |  Neg. p = 0.0196  |
+|      599       |       1        |        0.622   |        0.096   |        6.019   |  Neg. p = 0.0392  |
+|      600       |       1        |        0.880   |        0.051   |       13.363   |  Neg. p = 0.0196  |
+|      601       |       1        |        2.338   |        0.141   |       24.253   |  Neg. p = 0.0196  |
+|      604       |       1        |        1.775   |        0.098   |       20.822   |  Neg. p = 0.0196  |
+|      605       |       1        |        0.931   |        0.103   |        8.096   |  Neg. p = 0.0196  |
+|      606       |       1        |        1.863   |        0.132   |       11.220   |  Neg. p = 0.0196  |
+|      607       |       1        |        0.951   |        0.078   |        8.871   |  Neg. p = 0.0196  |
+|      610       |       1        |        1.422   |        0.096   |        9.186   |  Neg. p = 0.0588  |
+|      616       |       1        |        1.124   |        0.116   |        2.542   |  Neg. p = 0.0588  |
+|      620       |       1        |        3.634   |        0.000   |        4.251   |  Neg. p = 0.0196  |
+|      621       |       1        |        0.515   |        0.077   |        8.273   |  Neg. p = 0.0196  |
+|      622       |       1        |        0.920   |        0.180   |       10.409   |  Neg. p = 0.0196  |
+|      623       |       1        |        1.051   |        0.145   |       12.115   |  Neg. p = 0.0196  |
+|      624       |       1        |        0.969   |        0.099   |       15.739   |  Neg. p = 0.0196  |
+|      625       |       1        |        1.150   |        0.113   |       15.624   |  Neg. p = 0.0196  |
+|      626       |       1        |        1.480   |        0.155   |       22.815   |  Neg. p = 0.0196  |
+|      627       |       1        |        1.590   |        0.081   |       41.062   |  Neg. p = 0.0196  |
+|      628       |       1        |        0.842   |        0.078   |       18.606   |  Neg. p = 0.0196  |
+|      629       |       1        |        2.473   |        0.054   |       50.847   |  Neg. p = 0.0196  |
+|      630       |       1        |        1.075   |        0.063   |       25.270   |  Neg. p = 0.0196  |
+|      631       |       1        |        1.046   |        0.096   |       20.463   |  Neg. p = 0.0196  |
+|      632       |       1        |        0.651   |        0.127   |        7.211   |  Neg. p = 0.0392  |
+|      633       |       1        |        1.787   |        0.179   |       29.954   |  Neg. p = 0.0196  |
+|      634       |       1        |        0.836   |        0.051   |       19.219   |  Neg. p = 0.0196  |
+|      635       |       1        |        0.641   |        0.048   |       11.429   |  Neg. p = 0.0196  |
+|      636       |       1        |        1.154   |        0.115   |       20.185   |  Neg. p = 0.0196  |
+|      637       |       1        |        0.833   |        0.184   |        3.879   |  Neg. p = 0.0784  |
+|      638       |       1        |        1.728   |        0.355   |        7.241   |  Neg. p = 0.0196  |
+|      639       |       1        |        1.841   |        0.072   |       12.545   |  Neg. p = 0.0196  |
+|      640       |       1        |        1.085   |        0.098   |        7.176   |  Neg. p = 0.0196  |
+|      642       |       1        |        0.972   |        0.049   |       10.897   |  Neg. p = 0.0196  |
+|      644       |       1        |        0.580   |        0.000   |        5.235   |  Neg. p = 0.0196  |
+|      645       |       1        |        0.541   |        0.032   |        3.572   |  Neg. p = 0.0588  |
+|      646       |       1        |        2.246   |        0.048   |       17.034   |  Neg. p = 0.0196  |
+|      647       |       1        |        1.664   |        0.029   |        8.393   |  Neg. p = 0.0196  |
+|      649       |       1        |        0.404   |        0.030   |        3.881   |  Neg. p = 0.0588  |
+|      650       |       1        |        2.487   |        0.039   |       21.899   |  Neg. p = 0.0196  |
+|      652       |       1        |        2.283   |        0.065   |       16.803   |  Neg. p = 0.0196  |
+|      654       |       1        |        1.261   |        0.212   |       15.737   |  Neg. p = 0.0196  |
+|      655       |       1        |        1.006   |        0.091   |       21.747   |  Neg. p = 0.0196  |
+|      656       |       1        |        0.299   |        0.029   |        8.129   |  Neg. p = 0.0196  |
+|      657       |       1        |        0.720   |        0.140   |        9.366   |  Neg. p = 0.0196  |
+|      658       |       1        |        0.964   |        0.098   |       16.105   |  Neg. p = 0.0196  |
+|      659       |       1        |        0.900   |        0.041   |       27.151   |  Neg. p = 0.0196  |
+|      660       |       1        |        0.580   |        0.164   |        3.066   |  Neg. p = 0.0980  |
+|      661       |       1        |        0.860   |        0.217   |        5.996   |  Neg. p = 0.0196  |
+|      662       |       1        |        0.862   |        0.079   |       18.013   |  Neg. p = 0.0196  |
+|      663       |       1        |        0.677   |        0.164   |        6.382   |  Neg. p = 0.0392  |
+|      664       |       1        |        0.899   |        0.103   |       16.791   |  Neg. p = 0.0196  |
+|      665       |       1        |        1.346   |        0.067   |       42.489   |  Neg. p = 0.0196  |
+|      671       |       1        |        1.079   |        0.091   |       18.212   |  Neg. p = 0.0196  |
+|      672       |       1        |        0.609   |        0.186   |        3.522   |  Neg. p = 0.0980  |
+|      673       |       1        |        0.772   |        0.025   |       22.118   |  Neg. p = 0.0196  |
+|      677       |       1        |        1.325   |        0.119   |       18.883   |  Neg. p = 0.0196  |
+|      678       |       1        |        2.605   |        0.102   |       35.486   |  Neg. p = 0.0196  |
+|      679       |       1        |        1.961   |        0.175   |       18.251   |  Neg. p = 0.0196  |
+|      680       |       1        |        1.941   |        0.143   |       23.685   |  Neg. p = 0.0196  |
+|      681       |       1        |        1.074   |        0.116   |       12.308   |  Neg. p = 0.0196  |
+|      682       |       1        |        0.719   |        0.092   |        7.503   |  Neg. p = 0.0392  |
+|      683       |       1        |        2.859   |        0.075   |       37.481   |  Neg. p = 0.0196  |
+|      685       |       1        |        1.723   |        0.133   |        4.596   |  Neg. p = 0.0980  |
+|      686       |       1        |        0.924   |        0.167   |        8.851   |  Neg. p = 0.0392  |
+|      687       |       1        |        0.603   |        0.109   |        8.118   |  Neg. p = 0.0196  |
+|      690       |       1        |        1.037   |        0.223   |        5.941   |  Neg. p = 0.0392  |
+|      691       |       1        |        0.957   |        0.075   |       19.317   |  Neg. p = 0.0196  |
+|      692       |       1        |        0.810   |        0.093   |       16.316   |  Neg. p = 0.0196  |
+|      694       |       1        |        1.346   |        0.246   |       12.446   |  Neg. p = 0.0196  |
+|      695       |       1        |        1.028   |        0.099   |       22.628   |  Neg. p = 0.0196  |
+|      696       |       1        |        1.185   |        0.053   |       37.194   |  Neg. p = 0.0196  |
+|      704       |       1        |        1.681   |        0.000   |        7.317   |  Neg. p = 0.0196  |
+|      708       |       1        |        3.048   |        0.035   |       15.774   |  Neg. p = 0.0196  |
+|      709       |       1        |        3.355   |        0.059   |       13.982   |  Neg. p = 0.0196  |
+|      716       |       1        |        1.308   |        0.276   |        5.500   |  Neg. p = 0.0784  |
+|      717       |       1        |        0.751   |        0.069   |        6.784   |  Neg. p = 0.0196  |
+|      720       |       1        |        1.106   |        0.220   |        8.297   |  Neg. p = 0.0196  |
+|      721       |       1        |        1.280   |        0.087   |       22.209   |  Neg. p = 0.0196  |
+|      722       |       1        |        1.383   |        0.394   |       11.224   |  Neg. p = 0.0196  |
+|      724       |       1        |        1.247   |        0.255   |       10.798   |  Neg. p = 0.0196  |
+|      725       |       1        |        1.007   |        0.212   |        9.396   |  Neg. p = 0.0196  |
+|      726       |       1        |        0.916   |        0.119   |       15.098   |  Neg. p = 0.0196  |
+|      728       |       1        |        0.749   |        0.068   |       17.166   |  Neg. p = 0.0196  |
+|      729       |       1        |        0.960   |        0.075   |       20.646   |  Neg. p = 0.0196  |
+|      730       |       1        |        0.708   |        0.218   |        4.958   |  Neg. p = 0.0588  |
+|      731       |       1        |        0.584   |        0.134   |        6.956   |  Neg. p = 0.0196  |
+|      732       |       1        |        1.054   |        0.105   |       21.557   |  Neg. p = 0.0196  |
+|      733       |       1        |        1.723   |        0.273   |       24.892   |  Neg. p = 0.0196  |
+|      734       |       1        |        1.785   |        0.173   |       22.029   |  Neg. p = 0.0196  |
+|      735       |       1        |        2.121   |        0.295   |       28.351   |  Neg. p = 0.0196  |
+|      736       |       1        |        1.073   |        0.147   |       18.024   |  Neg. p = 0.0196  |
+|      741       |       1        |        4.012   |        0.240   |       11.725   |  Neg. p = 0.0196  |
+|      742       |       1        |        1.070   |        0.040   |       11.127   |  Neg. p = 0.0196  |
+|      743       |       1        |        1.479   |        0.203   |       10.169   |  Neg. p = 0.0196  |
+|      744       |       1        |        1.403   |        0.072   |       10.950   |  Neg. p = 0.0196  |
+|      745       |       1        |        0.930   |        0.202   |        4.579   |  Neg. p = 0.0392  |
+|      746       |       1        |        1.630   |        0.311   |        5.463   |  Neg. p = 0.0392  |
+|      748       |       1        |        0.839   |        0.080   |        5.395   |  Neg. p = 0.0392  |
+|      749       |       1        |        0.774   |        0.037   |       12.668   |  Neg. p = 0.0196  |
+|      750       |       1        |        0.561   |        0.178   |        3.315   |  Neg. p = 0.0588  |
+|      751       |       1        |        0.993   |        0.076   |       21.106   |  Neg. p = 0.0196  |
+|      752       |       1        |        1.765   |        0.074   |       39.991   |  Neg. p = 0.0196  |
+|      753       |       1        |        0.933   |        0.080   |       20.328   |  Neg. p = 0.0196  |
+|      754       |       1        |        1.025   |        0.072   |        7.012   |  Neg. p = 0.0588  |
+|      755       |       1        |        0.752   |        0.117   |       11.309   |  Neg. p = 0.0196  |
+|      756       |       1        |        1.010   |        0.081   |       20.002   |  Neg. p = 0.0196  |
+|      757       |       1        |        0.937   |        0.149   |       12.812   |  Neg. p = 0.0196  |
+|      758       |       1        |        1.375   |        0.090   |       13.938   |  Neg. p = 0.0196  |
+|      759       |       1        |        1.022   |        0.098   |       16.331   |  Neg. p = 0.0392  |
+|      760       |       1        |        1.455   |        0.268   |       17.434   |  Neg. p = 0.0196  |
+|      761       |       1        |        1.014   |        0.077   |       19.786   |  Neg. p = 0.0196  |
+|      763       |       1        |        1.081   |        0.224   |       12.912   |  Neg. p = 0.0392  |
+|      764       |       1        |        0.636   |        0.066   |       13.756   |  Neg. p = 0.0196  |
+|      765       |       1        |        0.951   |        0.040   |       26.306   |  Neg. p = 0.0196  |
+|      766       |       1        |        1.309   |        0.226   |       13.497   |  Neg. p = 0.0196  |
+|      767       |       1        |        1.293   |        0.234   |       14.234   |  Neg. p = 0.0196  |
+|      768       |       1        |        1.927   |        0.146   |       19.224   |  Neg. p = 0.0196  |
+|      769       |       1        |        1.281   |        0.055   |       36.068   |  Neg. p = 0.0196  |
+|      770       |       1        |        1.406   |        0.296   |       13.031   |  Neg. p = 0.0196  |
+|      771       |       1        |        2.052   |        0.087   |       44.233   |  Neg. p = 0.0196  |
+|      772       |       1        |        1.547   |        0.169   |       23.928   |  Neg. p = 0.0196  |
+|      773       |       1        |        0.687   |        0.096   |       11.371   |  Neg. p = 0.0392  |
+|      781       |       1        |        1.142   |        0.105   |       19.900   |  Neg. p = 0.0196  |
+|      782       |       1        |        0.741   |        0.215   |        6.077   |  Neg. p = 0.0196  |
+|      783       |       1        |        1.089   |        0.191   |       13.407   |  Neg. p = 0.0196  |
+|      785       |       1        |        0.871   |        0.078   |       22.488   |  Neg. p = 0.0196  |
+|      786       |       1        |        1.024   |        0.164   |        7.767   |  Neg. p = 0.0196  |
+|      787       |       1        |        1.225   |        0.310   |        9.409   |  Neg. p = 0.0196  |
+|      788       |       1        |        0.549   |        0.032   |        7.192   |  Neg. p = 0.0392  |
+|      789       |       1        |        1.139   |        0.070   |       20.463   |  Neg. p = 0.0196  |
+|      791       |       1        |        1.194   |        0.134   |        9.681   |  Neg. p = 0.0196  |
+|      793       |       1        |        0.563   |        0.125   |        2.959   |  Neg. p = 0.0784  |
+|      794       |       1        |        0.795   |        0.110   |        3.986   |  Neg. p = 0.0196  |
+|      795       |       1        |        0.985   |        0.164   |        8.655   |  Neg. p = 0.0196  |
+|      796       |       1        |        1.440   |        0.109   |       17.692   |  Neg. p = 0.0196  |
+|      797       |       1        |        1.204   |        0.035   |       31.292   |  Neg. p = 0.0196  |
+|      799       |       1        |        0.848   |        0.086   |       10.410   |  Neg. p = 0.0196  |
+|      801       |       1        |        1.177   |        0.041   |        4.010   |  Neg. p = 0.0980  |
+|      802       |       1        |        1.163   |        0.012   |       64.234   |  Neg. p = 0.0196  |
+|      803       |       1        |        1.761   |        0.076   |       39.975   |  Neg. p = 0.0196  |
+|      804       |       1        |        0.911   |        0.190   |        8.923   |  Neg. p = 0.0196  |
+|      805       |       1        |        0.651   |        0.053   |       16.620   |  Neg. p = 0.0196  |
+|      806       |       1        |        0.731   |        0.104   |       10.523   |  Neg. p = 0.0196  |
+|      807       |       1        |        1.467   |        0.047   |       25.244   |  Neg. p = 0.0196  |
+|      808       |       1        |        3.517   |        1.159   |       14.312   |  Neg. p = 0.0196  |
+|      810       |       1        |        1.742   |        0.188   |       21.059   |  Neg. p = 0.0196  |
+|      811       |       1        |        0.761   |        0.229   |        3.327   |  Neg. p = 0.0980  |
+|      812       |       1        |        0.767   |        0.052   |       16.751   |  Neg. p = 0.0196  |
+|      814       |       1        |        2.061   |        0.142   |       26.978   |  Neg. p = 0.0196  |
+|      816       |       1        |        1.294   |        0.172   |        9.150   |  Neg. p = 0.0196  |
+|      817       |       1        |        1.031   |        0.208   |        8.109   |  Neg. p = 0.0196  |
+|      818       |       1        |        1.853   |        0.122   |       27.171   |  Neg. p = 0.0196  |
+|      819       |       1        |        1.961   |        0.085   |       37.204   |  Neg. p = 0.0196  |
+|      821       |       1        |        1.483   |        0.201   |       16.512   |  Neg. p = 0.0196  |
+|      822       |       1        |        0.614   |        0.162   |        3.768   |  Neg. p = 0.0980  |
+|      825       |       1        |        1.896   |        0.156   |       33.662   |  Neg. p = 0.0196  |
+|      826       |       1        |        1.534   |        0.093   |       28.123   |  Neg. p = 0.0196  |
+|      827       |       1        |        1.501   |        0.233   |       19.154   |  Neg. p = 0.0196  |
+|      828       |       1        |        1.484   |        0.252   |       18.210   |  Neg. p = 0.0196  |
+|      829       |       1        |        0.944   |        0.136   |        8.477   |  Neg. p = 0.0196  |
+|      830       |       1        |        1.235   |        0.152   |       16.367   |  Neg. p = 0.0196  |
+|      831       |       1        |        0.926   |        0.134   |        8.193   |  Neg. p = 0.0392  |
+|      832       |       1        |        0.369   |        0.084   |        4.500   |  Neg. p = 0.0784  |
+|      833       |       1        |        5.812   |        0.005   |        9.828   |  Neg. p = 0.0392  |
+|      839       |       1        |        2.496   |        0.088   |       23.776   |  Neg. p = 0.0196  |
+|      840       |       1        |        0.970   |        0.028   |       13.694   |  Neg. p = 0.0196  |
+|      841       |       1        |        1.234   |        0.040   |       13.082   |  Neg. p = 0.0196  |
+|      842       |       1        |        0.456   |        0.035   |        4.635   |  Neg. p = 0.0588  |
+|      843       |       1        |        1.401   |        0.078   |       15.043   |  Neg. p = 0.0196  |
+|      844       |       1        |        0.948   |        0.041   |        9.988   |  Neg. p = 0.0196  |
+|      846       |       1        |        1.806   |        0.092   |       13.548   |  Neg. p = 0.0196  |
+|      848       |       1        |        1.801   |        0.015   |       19.057   |  Neg. p = 0.0196  |
+|      849       |       1        |        3.237   |        0.021   |       22.229   |  Neg. p = 0.0196  |
+|      850       |       1        |        1.668   |        0.035   |        8.794   |  Neg. p = 0.0196  |
+|      851       |       1        |        1.783   |        0.096   |        9.998   |  Neg. p = 0.0196  |
+|      863       |       1        |        1.797   |        0.112   |       18.162   |  Neg. p = 0.0196  |
+|      864       |       1        |        0.851   |        0.217   |        3.906   |  Neg. p = 0.0980  |
+|      866       |       1        |        1.813   |        0.207   |       13.782   |  Neg. p = 0.0196  |
+|      868       |       1        |        1.110   |        0.173   |        6.600   |  Neg. p = 0.0588  |
+|      869       |       1        |        0.775   |        0.237   |        3.762   |  Neg. p = 0.0980  |
+|      870       |       1        |        1.985   |        0.239   |       15.995   |  Neg. p = 0.0196  |
+|      873       |       1        |        1.283   |        0.109   |        9.120   |  Neg. p = 0.0392  |
+|      876       |       1        |        0.993   |        0.127   |        9.440   |  Neg. p = 0.0392  |
+|      877       |       1        |        0.694   |        0.072   |        8.442   |  Neg. p = 0.0196  |
+|      879       |       1        |        0.969   |        0.078   |       13.457   |  Neg. p = 0.0196  |
+|      880       |       1        |        0.806   |        0.173   |        4.801   |  Neg. p = 0.0392  |
+|      881       |       1        |        0.998   |        0.112   |       12.089   |  Neg. p = 0.0196  |
+|      882       |       1        |        0.964   |        0.180   |        7.854   |  Neg. p = 0.0196  |
+|      883       |       1        |        2.264   |        0.043   |       39.541   |  Neg. p = 0.0196  |
+|      884       |       1        |        0.729   |        0.159   |        4.300   |  Neg. p = 0.0392  |
+|      885       |       1        |        1.458   |        0.039   |       36.821   |  Neg. p = 0.0196  |
+|      886       |       1        |        0.946   |        0.030   |       26.195   |  Neg. p = 0.0196  |
+|      887       |       1        |        0.451   |        0.089   |        4.422   |  Neg. p = 0.0588  |
+|      893       |       1        |        0.940   |        0.239   |        4.175   |  Neg. p = 0.0980  |
+|      894       |       1        |        1.215   |        0.256   |        8.467   |  Neg. p = 0.0196  |
+|      895       |       1        |        1.181   |        0.170   |        7.758   |  Neg. p = 0.0196  |
+|      896       |       1        |        1.042   |        0.178   |        8.622   |  Neg. p = 0.0196  |
+|      897       |       1        |        1.030   |        0.144   |       10.394   |  Neg. p = 0.0196  |
+|      898       |       1        |        0.960   |        0.191   |        6.886   |  Neg. p = 0.0196  |
+|      899       |       1        |        1.734   |        0.116   |       18.046   |  Neg. p = 0.0196  |
+|      901       |       1        |        2.189   |        0.530   |       13.738   |  Neg. p = 0.0196  |
+|      903       |       1        |        1.379   |        0.301   |       13.382   |  Neg. p = 0.0196  |
+|      904       |       1        |        1.209   |        0.113   |       17.456   |  Neg. p = 0.0196  |
+|      905       |       1        |        1.535   |        0.272   |       16.948   |  Neg. p = 0.0196  |
+|      906       |       1        |        0.674   |        0.118   |       11.672   |  Neg. p = 0.0196  |
+|      907       |       1        |        0.828   |        0.152   |       11.621   |  Neg. p = 0.0196  |
+|      909       |       1        |        0.868   |        0.212   |        8.692   |  Neg. p = 0.0196  |
+|      910       |       1        |        1.154   |        0.162   |       12.049   |  Neg. p = 0.0196  |
+|      911       |       1        |        0.649   |        0.122   |        8.860   |  Neg. p = 0.0196  |
+|      912       |       1        |        1.088   |        0.071   |       25.879   |  Neg. p = 0.0196  |
+|      913       |       1        |        0.562   |        0.113   |        6.358   |  Neg. p = 0.0196  |
+|      915       |       1        |        0.957   |        0.111   |       18.870   |  Neg. p = 0.0196  |
+|      916       |       1        |        0.667   |        0.107   |        6.235   |  Neg. p = 0.0392  |
+|      918       |       1        |        1.700   |        0.221   |       26.497   |  Neg. p = 0.0196  |
+|      920       |       1        |        1.029   |        0.161   |        9.713   |  Neg. p = 0.0196  |
+|      921       |       1        |        1.169   |        0.413   |        5.638   |  Neg. p = 0.0392  |
+|      922       |       1        |        1.390   |        0.218   |       11.251   |  Neg. p = 0.0196  |
+|      923       |       1        |        1.822   |        0.077   |       24.534   |  Neg. p = 0.0196  |
+|      924       |       1        |        0.971   |        0.188   |        5.293   |  Neg. p = 0.0392  |
+|      925       |       1        |        1.880   |        0.154   |       18.298   |  Neg. p = 0.0196  |
+|      926       |       1        |        1.019   |        0.182   |        7.332   |  Neg. p = 0.0196  |
+|      927       |       1        |        1.066   |        0.144   |        8.554   |  Neg. p = 0.0392  |
+|      928       |       1        |        0.962   |        0.118   |        9.924   |  Neg. p = 0.0196  |
+|      929       |       1        |        0.975   |        0.132   |        8.858   |  Neg. p = 0.0196  |
+|      931       |       1        |        0.973   |        0.148   |        6.412   |  Neg. p = 0.0392  |
+|      933       |       1        |        1.468   |        0.187   |       10.765   |  Neg. p = 0.0196  |
+|      935       |       1        |        1.272   |        0.177   |        5.019   |  Neg. p = 0.0588  |
+|      936       |       1        |        2.157   |        0.097   |       21.040   |  Neg. p = 0.0196  |
+|      937       |       1        |        1.267   |        0.225   |        7.419   |  Neg. p = 0.0392  |
+|      938       |       1        |        1.207   |        0.147   |       10.870   |  Neg. p = 0.0196  |
+|      939       |       1        |        2.071   |        0.150   |        6.882   |  Neg. p = 0.0196  |
+|      942       |       1        |        0.922   |        0.139   |        4.653   |  Neg. p = 0.0196  |
+|      943       |       1        |        0.534   |        0.048   |        3.210   |  Neg. p = 0.0980  |
+|      944       |       1        |        2.312   |        0.096   |       23.639   |  Neg. p = 0.0196  |
+|      947       |       1        |        3.222   |        0.049   |       34.357   |  Neg. p = 0.0196  |
+|      948       |       1        |        2.469   |        0.761   |        2.286   |  Neg. p = 0.0980  |
+|      949       |       1        |        2.292   |        0.154   |       17.448   |  Neg. p = 0.0196  |
+|      951       |       1        |        0.935   |        0.100   |        7.693   |  Neg. p = 0.0196  |
+|      953       |       1        |        1.675   |        0.162   |        4.919   |  Neg. p = 0.0196  |
+|      954       |       1        |        0.716   |        0.057   |        6.985   |  Neg. p = 0.0392  |
+|      955       |       1        |        3.220   |        0.036   |       13.872   |  Neg. p = 0.0196  |
+|      956       |       1        |        1.504   |        0.021   |        9.351   |  Neg. p = 0.0196  |
+|      957       |       1        |        0.236   |        0.018   |        3.218   |  Neg. p = 0.0588  |
+|      961       |       1        |        1.706   |        0.000   |        6.823   |  Neg. p = 0.0196  |
+|      962       |       1        |        2.841   |        0.000   |       10.760   |  Neg. p = 0.0196  |
+|      965       |       1        |        2.012   |        0.000   |        7.706   |  Neg. p = 0.0392  |
+|      966       |       1        |        1.186   |        0.000   |        4.527   |  Neg. p = 0.0196  |
+|      967       |       1        |        1.699   |        0.000   |        5.648   |  Neg. p = 0.0392  |
+|      968       |       1        |        2.551   |        0.000   |        8.327   |  Neg. p = 0.0196  |
+|      974       |       1        |        1.849   |        0.000   |        7.662   |  Neg. p = 0.0196  |
+|      976       |       1        |        1.203   |        0.000   |        4.726   |  Neg. p = 0.0784  |
+|      978       |       1        |        3.548   |        0.000   |        4.385   |  Neg. p = 0.0392  |
+|      979       |       1        |        2.032   |        0.000   |        6.370   |  Neg. p = 0.0980  |
+|      985       |       1        |        1.612   |        0.357   |        1.589   |  Neg. p = 0.0980  |
+|      986       |       1        |        3.184   |        0.000   |       10.892   |  Neg. p = 0.0196  |
+|      988       |       1        |        1.801   |        0.000   |        7.901   |  Neg. p = 0.0196  |
+|      990       |       1        |        4.036   |        0.000   |       15.774   |  Neg. p = 0.0196  |
+|      992       |       1        |        3.972   |        0.000   |       10.729   |  Neg. p = 0.0196  |
+|      993       |       1        |        0.755   |        0.062   |       14.810   |  Neg. p = 0.0196  |
+|      994       |       1        |        0.795   |        0.202   |        5.700   |  Neg. p = 0.0588  |
+|      996       |       1        |        0.722   |        0.107   |        9.884   |  Neg. p = 0.0196  |
+|      998       |       1        |        0.812   |        0.112   |       13.533   |  Neg. p = 0.0196  |
+|      1001      |       1        |        0.449   |        0.124   |        4.771   |  Neg. p = 0.0588  |
+|      1003      |       1        |        0.865   |        0.327   |        4.680   |  Neg. p = 0.0588  |
+|      1006      |       1        |        1.701   |        0.156   |       30.533   |  Neg. p = 0.0196  |
+|      1008      |       1        |        1.223   |        0.085   |       19.366   |  Neg. p = 0.0196  |
+|      1016      |       1        |        1.491   |        0.021   |       61.548   |  Neg. p = 0.0196  |
+|      1017      |       1        |        1.628   |        0.358   |       16.606   |  Neg. p = 0.0196  |
+|      1020      |       1        |        0.586   |        0.166   |        4.068   |  Neg. p = 0.0980  |
+|      1045      |       1        |        3.124   |        0.128   |       12.920   |  Neg. p = 0.0196  |
+|      1046      |       1        |        0.628   |        0.079   |        9.781   |  Neg. p = 0.0196  |
+|      1047      |       1        |        0.599   |        0.063   |       13.346   |  Neg. p = 0.0196  |
+|      1048      |       1        |        1.082   |        0.150   |       15.366   |  Neg. p = 0.0196  |
+|      1049      |       1        |        1.045   |        0.114   |       18.778   |  Neg. p = 0.0196  |
+|      1050      |       1        |        0.987   |        0.085   |       23.463   |  Neg. p = 0.0196  |
+|      1051      |       1        |        0.692   |        0.153   |        7.350   |  Neg. p = 0.0392  |
+|      1052      |       1        |        0.546   |        0.132   |        4.973   |  Neg. p = 0.0588  |
+|      1053      |       1        |        1.579   |        0.097   |       33.077   |  Neg. p = 0.0196  |
+|      1054      |       1        |        0.789   |        0.047   |       15.807   |  Neg. p = 0.0196  |
+|      1055      |       1        |        0.799   |        0.091   |       16.351   |  Neg. p = 0.0196  |
+|      1057      |       1        |        0.511   |        0.123   |        6.820   |  Neg. p = 0.0392  |
+|      1058      |       1        |        1.106   |        0.524   |        3.499   |  Neg. p = 0.0980  |
+|      1059      |       1        |        1.397   |        0.122   |       21.592   |  Neg. p = 0.0196  |
+|      1060      |       1        |        0.809   |        0.091   |       14.422   |  Neg. p = 0.0196  |
+|      1061      |       1        |        0.569   |        0.065   |       10.317   |  Neg. p = 0.0392  |
+|      1062      |       1        |        0.867   |        0.296   |        5.469   |  Neg. p = 0.0196  |
+|      1063      |       1        |        1.244   |        0.057   |       38.776   |  Neg. p = 0.0196  |
+|      1066      |       1        |        0.000   |        0.124   |        1.913   |  Pos. p = 0.0784  |
+|      1068      |       1        |        1.538   |        0.000   |        7.975   |  Neg. p = 0.0196  |
+|      1069      |       1        |        1.491   |        0.000   |        6.659   |  Neg. p = 0.0392  |
+|      1075      |       1        |        0.000   |        1.811   |        4.229   |  Pos. p = 0.0784  |
+|      1076      |       1        |        1.573   |        0.361   |        2.510   |  Neg. p = 0.0784  |
+|      1077      |       1        |        0.341   |        0.039   |        6.198   |  Neg. p = 0.0392  |
+|      1078      |       1        |        0.401   |        0.079   |        4.777   |  Neg. p = 0.0392  |
+|      1080      |       1        |        1.432   |        0.067   |       30.696   |  Neg. p = 0.0196  |
+|      1081      |       1        |        1.261   |        0.118   |       17.255   |  Neg. p = 0.0196  |
+|      1082      |       1        |        0.572   |        0.074   |        5.094   |  Neg. p = 0.0196  |
+|      1083      |       1        |        0.908   |        0.163   |        7.839   |  Neg. p = 0.0196  |
+|      1084      |       1        |        0.846   |        0.063   |       20.449   |  Neg. p = 0.0196  |
+|      1085      |       1        |        1.220   |        0.092   |       24.107   |  Neg. p = 0.0196  |
+|      1086      |       1        |        1.296   |        0.144   |       20.191   |  Neg. p = 0.0196  |
+|      1087      |       1        |        0.598   |        0.047   |       16.806   |  Neg. p = 0.0196  |
+|      1088      |       1        |        0.522   |        0.104   |        6.356   |  Neg. p = 0.0196  |
+|      1089      |       1        |        1.049   |        0.078   |       14.905   |  Neg. p = 0.0196  |
+|      1091      |       1        |        0.814   |        0.112   |       10.834   |  Neg. p = 0.0196  |
+|      1093      |       1        |        1.004   |        0.059   |       11.806   |  Neg. p = 0.0196  |
+|      1094      |       1        |        2.023   |        0.250   |       10.825   |  Neg. p = 0.0196  |
+|      1095      |       1        |        0.642   |        0.113   |        6.159   |  Neg. p = 0.0588  |
+|      1096      |       1        |        0.828   |        0.124   |        8.428   |  Neg. p = 0.0196  |
+|      1097      |       1        |        1.349   |        0.064   |       23.950   |  Neg. p = 0.0196  |
+|      1098      |       1        |        0.676   |        0.065   |       11.736   |  Neg. p = 0.0196  |
+|      1100      |       1        |        3.170   |        0.333   |        8.906   |  Neg. p = 0.0196  |
+|      1103      |       1        |        2.204   |        0.245   |        5.001   |  Neg. p = 0.0392  |
+|      1106      |       1        |        1.187   |        0.000   |        4.298   |  Neg. p = 0.0784  |
+|      1115      |       1        |        0.000   |        1.055   |        2.906   |  Pos. p = 0.0980  |
+|      1116      |       1        |        1.767   |        0.000   |        6.216   |  Neg. p = 0.0392  |
+|      1117      |       1        |        2.434   |        0.000   |       10.388   |  Neg. p = 0.0196  |
+|      1120      |       1        |        2.703   |        0.000   |        9.241   |  Neg. p = 0.0196  |1
+|      1126      |       1        |        1.222   |        0.000   |        4.884   |  Neg. p = 0.0588  |
+|      1127      |       1        |        0.633   |        0.000   |        2.415   |  Neg. p = 0.0588  |
+|      1129      |       1        |        1.928   |        0.000   |        7.377   |  Neg. p = 0.0196  |
+|      1131      |       1        |        1.999   |        0.000   |        6.674   |  Neg. p = 0.0392  |
+|      1134      |       1        |        3.174   |        0.000   |       11.164   |  Neg. p = 0.0196  |
+|      1136      |       1        |        3.667   |        0.000   |       10.710   |  Neg. p = 0.0196  |
+|      1137      |       1        |        1.401   |        0.000   |        6.624   |  Neg. p = 0.0588  |
+|      1138      |       1        |        1.966   |        0.000   |        6.660   |  Neg. p = 0.0196  |
+|      1139      |       1        |        1.219   |        0.000   |        5.050   |  Neg. p = 0.0588  |
+|      1141      |       1        |        4.926   |        0.000   |       17.039   |  Neg. p = 0.0196  |
+|      1143      |       1        |        3.143   |        0.000   |       10.071   |  Neg. p = 0.0392  |
+|      1144      |       1        |        1.011   |        0.000   |        4.263   |  Neg. p = 0.0980  |
+|      1145      |       1        |        2.101   |        0.000   |        7.196   |  Neg. p = 0.0392  |
+|      1147      |       1        |        0.927   |        0.000   |        4.409   |  Neg. p = 0.0588  |
+|      1149      |       1        |        3.956   |        0.000   |       13.872   |  Neg. p = 0.0196  |
+|      1156      |       1        |        1.088   |        0.059   |        6.430   |  Neg. p = 0.0196  |
+|      1157      |       1        |        0.929   |        0.171   |        3.293   |  Neg. p = 0.0980  |
+|      1159      |       1        |        3.798   |        0.078   |       18.216   |  Neg. p = 0.0196  |
+|      1161      |       1        |        1.461   |        0.122   |        9.568   |  Neg. p = 0.0196  |
+|      1162      |       1        |        1.534   |        0.073   |       17.785   |  Neg. p = 0.0196  |
+|      1164      |       1        |        0.985   |        0.033   |       18.668   |  Neg. p = 0.0196  |
+|      1165      |       1        |        1.037   |        0.107   |       13.954   |  Neg. p = 0.0196  |
+|      1166      |       1        |        0.697   |        0.046   |       13.257   |  Neg. p = 0.0196  |
+|      1168      |       1        |        0.410   |        0.088   |        4.367   |  Neg. p = 0.0196  |
+|      1171      |       1        |        1.032   |        0.094   |       16.278   |  Neg. p = 0.0196  |
+|      1174      |       1        |        0.852   |        0.120   |       11.400   |  Neg. p = 0.0196  |
+|      1175      |       1        |        1.173   |        0.121   |       17.097   |  Neg. p = 0.0196  |
+|      1177      |       1        |        0.876   |        0.180   |        9.121   |  Neg. p = 0.0392  |
+|      1178      |       1        |        0.689   |        0.068   |       14.458   |  Neg. p = 0.0196  |
+|      1180      |       1        |        1.134   |        0.069   |       18.121   |  Neg. p = 0.0196  |
+|      1184      |       1        |        0.581   |        0.086   |        3.382   |  Neg. p = 0.0392  |
+|      1185      |       1        |        0.590   |        0.093   |        7.285   |  Neg. p = 0.0196  |
+|      1187      |       1        |        0.757   |        0.128   |        8.721   |  Neg. p = 0.0196  |
+|      1188      |       1        |        0.558   |        0.108   |        5.731   |  Neg. p = 0.0588  |
+|      1189      |       1        |        0.584   |        0.091   |        7.344   |  Neg. p = 0.0392  |
+|      1191      |       1        |        0.688   |        0.095   |        4.306   |  Neg. p = 0.0196  |
+|      1198      |       1        |        2.334   |        0.086   |       15.125   |  Neg. p = 0.0196  |
+|      1200      |       1        |        1.247   |        0.173   |        2.633   |  Neg. p = 0.0980  |
+|      1203      |       1        |        1.668   |        0.221   |        2.408   |  Neg. p = 0.0784  |
+|      1207      |       1        |        1.986   |        0.016   |        4.252   |  Neg. p = 0.0588  |
+|      1214      |       1        |        0.852   |        0.000   |        2.973   |  Neg. p = 0.0980  |
+|      1219      |       1        |        1.498   |        0.000   |        5.622   |  Neg. p = 0.0392  |
+|      1224      |       1        |        2.637   |        0.503   |        3.868   |  Neg. p = 0.0980  |
+### ** Found _3_ sites under pervasive positive diversifying and _649_ sites under negative selection at p <= 0.1**
+(base) fred@192 Downloads % 
+
+H3 gene
+
+Last login: Thu Oct 30 02:41:34 on ttys004
+(base) fred@192 Downloads % conda activate /opt/miniconda3/envs/paml_env cd ~/Downloads
+ArgumentError: activate does not accept more than one argument:
+['/opt/miniconda3/envs/paml_env', 'cd', '/Users/fred/Downloads']
+(base) fred@192 Downloads % conda config --add channels conda-forge 
+Warning: 'conda-forge' already in 'channels' list, moving to the top
+(base) fred@192 Downloads % conda config --add channels bioconda
+Warning: 'bioconda' already in 'channels' list, moving to the top
+(base) fred@192 Downloads % conda config --set channel_priority strict 
+(base) fred@192 Downloads % conda install hyphy
+2 channel Terms of Service accepted
+Channels:
+ - bioconda
+ - conda-forge
+ - defaults
+Platform: osx-arm64
+Collecting package metadata (repodata.json): done
+Solving environment: done
+==> WARNING: A newer version of conda exists. <==
+    current version: 25.7.0
+    latest version: 25.9.1
+Please update conda by running
+    $ conda update -n base -c conda-forge conda
+# All requested packages already installed.
+(base) fred@192 Downloads % hyphy i-
+Error:
+Could not read batch file '/Users/fred/Downloads/i-'.
+Path stack:
+	/opt/anaconda3/share/hyphy/
+	/Users/fred/Downloads/
+Check errors.log for execution error details.
+(base) fred@192 Downloads % hyphy i-
+Error:
+Could not read batch file '/Users/fred/Downloads/i-'.
+Path stack:
+	/opt/anaconda3/share/hyphy/
+	/Users/fred/Downloads/
+Check errors.log for execution error details.
+(base) fred@192 Downloads % hyphy -i
+HYPHY 2.5.64(MP) for Darwin on arm64 ARM Neon SIMD zlib (v1.2.13)
+***************** TYPES OF STANDARD ANALYSES *****************
+	(1) Selection Analyses
+	(2) Evolutionary Hypothesis Testing
+	(3) Relative evolutionary rate inference
+	(4) Coevolutionary analysis
+	(5) Basic Analyses
+	(6) Codon Selection Analyses
+	(7) Compartmentalization
+	(8) Data File Tools
+	(9) Miscellaneous
+	(10) Model Comparison
+	(11) Molecular Clock
+	(12) Phylogeny Reconstruction
+	(13) Positive Selection
+	(14) Recombination
+	(15) Selection/Recombination
+	(16) Relative Rate
+	(17) Relative Ratio
+ Please select type of analyses you want to list (or press ENTER to process custom batch file):1
+***************** FILES IN 'Selection Analyses' ***************** 
+	(1) [MEME] Test for episodic site-level selection using MEME (Mixed Effects Model of Evolution).
+	(2) [FEL] Test for pervasive site-level selection using FEL (Fixed Effects Likelihood).
+	(3) [SLAC] Test for pervasive site-level selection using SLAC (Single Likelihood Ancestor Counting).
+	(4) [FUBAR] Test for pervasive site-level selection using FUBAR (Fast Unconstrained Bayesian AppRoximation for inferring selection).
+	(5) [BUSTED] Test for episodic gene-wide selection using BUSTED (Branch-site Unrestricted Statistical Test of Episodic Diversification).
+	(6) [aBSREL] Test for lineage-specific evolution using the branch-site method aBS-REL (Adaptive Branch-Site Random Effects Likelihood).
+	(7) [RELAX] Test for relaxation of selection pressure along a specified set of test branches using RELAX (a random effects test of selection relaxation).
+	(8) [FADE] Test a protein alignment for directional selection towards specific amino acids along a specified set of test branches using FADE (a FUBAR Approach to Directional Evolution).
+	(9) [PRIME] 
+	(10) [Error-Filter] Use a BUSTED-E model fit to clean-up a sequence alignment
+ Please select the analysis you would like to perform (or press ENTER to return to the list of analysis types):2
+Analysis Description
+--------------------
+FEL (Fixed Effects Likelihood) estimates site-wise synonymous (&alpha;)
+and non-synonymous (&beta;) rates, and uses a likelihood ratio test to
+determine if beta &neq; alpha at a site. The estimates aggregate
+information over all branches, so the signal is derived from pervasive
+diversification or conservation. A subset of branches can be selected
+for testing as well, in which case an additional (nuisance) parameter
+will be inferred -- the non-synonymous rate on branches NOT selected for
+testing. Multiple partitions within a NEXUS file are also supported for
+recombination - aware analysis. Version 2.5 adds MH support. 
+- __Requirements__: in-frame codon alignment and a phylogenetic tree
+- __Citation__: Not So Different After All: A Comparison of Methods for Detecting Amino
+Acid Sites Under Selection (2005). _Mol Biol Evol_ 22 (5): 1208-1222
+- __Written by__: Sergei L Kosakovsky Pond and Simon DW Frost
+- __Contact Information__: spond@temple.edu
+- __Analysis Version__: 2.5
+####Choose Genetic Code
+1. [**Universal**] Universal code. (Genebank transl_table=1).
+2. [**Vertebrate-mtDNA**] Vertebrate mitochondrial DNA code. (Genebank transl_table=2).
+3. [**Yeast-mtDNA**] Yeast mitochondrial DNA code. (Genebank transl_table=3).
+4. [**Mold-Protozoan-mtDNA**] Mold, Protozoan and Coelenterate mitochondrial DNA and the Mycloplasma/Spiroplasma code. (Genebank transl_table=4).
+5. [**Invertebrate-mtDNA**] Invertebrate mitochondrial DNA code. (Genebank transl_table=5).
+6. [**Ciliate-Nuclear**] Ciliate, Dasycladacean and Hexamita Nuclear code. (Genebank transl_table=6).
+7. [**Echinoderm-mtDNA**] Echinoderm mitochondrial DNA code. (Genebank transl_table=9).
+8. [**Euplotid-Nuclear**] Euplotid Nuclear code. (Genebank transl_table=10).
+9. [**Alt-Yeast-Nuclear**] Alternative Yeast Nuclear code. (Genebank transl_table=12).
+10. [**Ascidian-mtDNA**] Ascidian mitochondrial DNA code. (Genebank transl_table=13).
+11. [**Flatworm-mtDNA**] Flatworm mitochondrial DNA code. (Genebank transl_table=14).
+12. [**Blepharisma-Nuclear**] Blepharisma Nuclear code. (Genebank transl_table=15).
+13. [**Chlorophycean-mtDNA**] Chlorophycean Mitochondrial Code (transl_table=16).
+14. [**Trematode-mtDNA**] Trematode Mitochondrial Code (transl_table=21).
+15. [**Scenedesmus-obliquus-mtDNA**] Scenedesmus obliquus mitochondrial Code (transl_table=22).
+16. [**Thraustochytrium-mtDNA**] Thraustochytrium Mitochondrial Code (transl_table=23).
+17. [**Pterobranchia-mtDNA**] Pterobranchia Mitochondrial Code (transl_table=24).
+18. [**SR1-and-Gracilibacteria**] Candidate Division SR1 and Gracilibacteria Code (transl_table=25).
+19. [**Pachysolen-Nuclear**] Pachysolen tannophilus Nuclear Code (transl_table=26).
+20. [**Mesodinium-Nuclear**] Mesodinium Nuclear Code (transl_table=29)
+21. [**Peritrich-Nuclear**] Peritrich Nuclear Code (transl_table=30)
+22. [**Cephalodiscidae-mtDNA**] Cephalodiscidae Mitochondrial UAA-Tyr Code (transl_table=33)
+>Please choose an option (or press q to cancel selection):1
+>Select a coding sequence alignment file (`/Users/fred/Downloads/`) H3_master_TRIMMED.fas
+-------
+>[WARNING] '/Users/fred/Downloads/H3_master_TRIMMED.fas' contains 1
+duplicate sequence. Identical sequences do not contribute any
+information to the analysis and only slow down computation. Please
+consider removing duplicate or 'nearly' duplicate sequences, e.g. using
+https://github.com/veg/hyphy-analyses/tree/master/remove-duplicates
+prior to running selection analyses
+-------
+>Please select a tree file for the data: (`/Users/fred/Downloads/`) H3_FINAL.tree
+/Users/fred/Downloads/H3_FINAL.tree
+H3_FINAL.tree
+>Loaded a multiple sequence alignment with **620** sequences, **1238** codons, and **1** partitions from `/Users/fred/Downloads/H3_master_TRIMMED.fas`
+####Choose the set of branches to test for selection
+1. [**All**] Include all branches in the analysis
+2. [**Internal**] Include all internal branches in the analysis
+3. [**Leaves**] Include all leaf branches in the analysis
+4. [**Unlabeled branches**] Set of 1237 unlabeled branches
+>Please choose an option (or press q to cancel selection):1
+####Use synonymous rate variation? Strongly recommended YES for selection inference.
+1. [**Yes**] [Recommended] Consider synonymous rate variation (dS varies across sites).
+2. [**No**] Ignore synonymous rate variation (dS := 1 at each site).
+>Please choose an option (or press q to cancel selection):1
+####Include support for multiple nucleotide substitutions
+1. [**Double**] Include branch-specific rates for double nucleotide substitutions
+2. [**Double+Triple**] Include branch-specific rates for double and triple nucleotide substitutions
+3. [**None**] [Default] Use standard models which permit only single nucleotide changes to occur instantly
+>Please choose an option (or press q to cancel selection):3
+>Select the p-value threshold to use when testing for selection (permissible range = [0,1], default value = 0.1): 0.1
+####Compute profile likelihood intervals for site-level dN/dS
+1. [**Yes**] Compute profile likelihood confidence intervals for dN/dS at each site (~2x slower).
+2. [**No**] [Default] Do not compute likelihood confidence intervals
+>Please choose an option (or press q to cancel selection):2
+Only analyze sites whose 1-based indices match the following list (null to skip) : null
+For sites whose 1-based indices match the following list, write out likelihood function snapshots (null string to skip) : null string
+>[Advanced setting, will result in MUCH SLOWER run time] Perform parametric bootstrap resampling to derive site-level null LRT distributions up to this many replicates per site. Recommended use for small to medium (<30 sequences) datasets (permissible range = [0,1000], default value = 50, integer): 50
+>Save the resulting JSON file to (`/Users/fred/Downloads/`) FEL_H3_results.json
+### Branches to include in the FEL analysis
+Selected 1237 branches to include in FEL calculations: `seq448, seq366, seq414, seq27, seq391, Node8, Node6, seq96, seq430, Node11, Node5, Node3, Node1, seq514, seq420, seq213, seq266, Node22, Node20, seq271, seq402, seq443, Node28, Node26, seq293, Node25, Node19, seq55, seq579, Node34, seq455, seq194, seq107, seq219, Node42, Node40, Node38, seq305, seq582, Node45, Node37, Node33, seq355, seq508, Node50, seq502, seq104, seq159, Node55, Node53, Node49, seq115, seq178, seq287, Node64, Node62, seq491, seq585, Node67, Node61, seq174, seq316, seq441, Node79, seq286, seq202, seq372, Node91, seq396, seq490, seq125, Node100, seq77, seq413, Node105, seq390, seq187, Node108, Node104, seq608, seq207, seq578, Node114, Node112, seq384, seq453, Node117, Node111, Node103, Node99, Node97, seq601, seq20, Node120, Node96, seq30, Node95, seq57, seq614, Node124, Node94, Node90, seq418, Node89, seq435, seq49, seq169, Node131, Node129, seq298, Node128, Node88, Node86, seq101, Node85, seq276, seq303, seq429, Node139, seq67, seq83, Node142, Node138, Node136, Node84, seq88, seq292, seq119, seq181, Node152, Node150, seq496, seq594, Node155, Node149, Node147, seq108, seq163, Node159, seq513, seq43, seq212, seq70, Node168, Node166, Node164, seq505, Node163, seq37, seq95, Node172, Node162, Node158, Node146, seq379, seq528, seq136, seq25, Node179, Node177, Node175, Node145, Node83, seq360, seq367, seq157, seq133, seq472, Node190, Node188, Node186, Node184, seq519, seq586, seq113, seq460, Node199, Node197, seq222, seq310, Node203, seq61, seq191, Node206, Node202, Node196, Node194, seq407, seq447, Node210, seq218, seq425, Node213, Node209, Node193, Node183, seq270, seq15, seq466, Node218, Node216, Node182, Node82, Node78, Node76, seq199, seq267, seq171, seq438, Node231, seq463, seq32, seq204, Node239, seq93, Node238, seq313, Node237, Node235, seq363, seq126, seq155, seq469, Node249, Node247, Node245, seq86, seq492, seq589, seq177, seq117, seq289, Node261, Node259, Node257, Node255, Node253, seq487, seq64, seq17, Node274, Node272, seq449, Node271, seq97, seq416, seq28, seq393, Node285, Node283, seq432, Node282, Node280, seq369, Node279, seq382, seq522, Node290, Node278, Node270, seq301, seq454, Node293, Node269, seq58, seq581, Node297, seq220, seq112, seq196, Node303, Node301, seq457, seq306, seq596, Node308, Node306, Node300, Node296, Node268, seq273, seq404, seq444, Node316, Node314, seq422, seq11, seq21, seq279, Node323, Node321, Node319, Node313, seq295, Node312, seq375, seq80, seq410, seq73, seq605, Node336, Node334, Node332, seq283, Node331, Node329, seq51, Node328, seq121, seq185, seq602, Node343, Node341, Node327, Node311, Node267, seq516, Node266, seq46, seq166, Node349, seq387, seq399, Node352, Node348, seq507, seq102, seq161, Node358, seq510, seq357, seq501, seq617, Node366, seq190, seq40, seq210, Node372, Node370, seq69, seq498, Node375, Node369, Node365, Node363, Node361, Node357, Node355, Node347, Node265, seq215, seq479, seq611, seq134, seq529, Node384, Node382, Node380, Node378, Node264, Node252, Node244, Node234, Node230, Node228, seq575, Node227, Node225, seq484, Node224, seq480, Node223, seq483, seq349, seq570, seq474, seq264, seq6, seq332, seq538, Node411, Node409, seq238, seq330, Node415, seq254, seq242, seq145, Node421, Node419, seq328, Node418, Node414, Node408, Node406, Node404, seq7, seq234, seq248, seq540, Node431, Node429, seq151, seq232, Node435, seq230, seq592, Node438, Node434, Node428, seq139, seq597, seq326, seq568, Node449, Node447, seq240, seq476, Node454, seq246, seq550, Node457, Node453, seq546, Node452, Node446, seq340, seq260, seq236, Node464, Node462, seq262, seq318, Node468, seq536, Node467, Node461, Node445, seq336, seq324, seq5, seq141, seq255, seq346, seq554, Node485, seq322, seq562, Node488, Node484, Node482, Node480, Node478, Node476, Node474, seq320, seq258, seq227, seq147, Node495, Node493, Node491, Node473, seq552, Node472, Node444, seq149, seq250, seq348, seq143, seq556, Node505, Node503, Node501, Node499, Node443, Node441, Node427, Node425, Node403, seq534, seq544, seq338, seq566, Node513, Node511, Node509, seq532, seq341, seq344, seq252, seq547, seq564, seq244, seq352, Node528, Node526, Node524, Node522, Node520, Node518, Node516, Node508, Node402, Node400, seq572, seq334, seq354, Node533, Node531, Node399, seq542, Node398, seq560, Node397, seq558, Node396, Node394, seq571, seq333, seq353, Node543, Node541, seq263, seq335, Node553, seq345, seq553, Node560, seq561, seq321, Node563, Node559, seq256, Node558, seq4, Node557, seq323, seq140, Node568, Node556, Node552, seq257, seq319, seq146, seq228, Node576, Node574, Node572, seq233, seq595, seq325, seq567, Node586, Node584, seq261, seq317, Node589, Node583, Node581, seq235, seq545, seq239, seq475, Node601, seq245, seq549, Node604, Node600, Node598, seq551, Node597, seq259, Node596, seq249, seq347, seq142, seq555, Node614, Node612, seq148, Node611, Node609, Node595, seq339, Node594, Node592, Node580, seq535, Node579, Node571, Node551, seq533, seq543, seq337, seq565, Node625, Node623, Node621, seq8, Node620, Node550, seq138, Node549, seq569, Node548, seq559, Node547, seq541, Node546, Node540, seq343, seq251, seq548, seq243, seq351, seq563, Node642, Node640, Node638, Node636, Node634, seq342, seq223, seq473, Node648, Node646, seq531, seq224, seq226, seq225, Node656, Node654, Node652, seq144, seq253, seq241, Node663, seq331, seq537, Node667, seq327, seq237, seq329, Node672, Node670, Node666, Node662, Node660, seq247, seq539, Node676, seq150, seq231, seq350, Node682, Node680, seq590, seq229, seq557, Node687, Node685, Node679, Node675, Node659, Node651, Node645, Node633, Node539, Node393, Node391, seq315, seq94, seq365, seq471, seq129, seq154, Node701, Node699, Node697, Node695, seq376, seq489, seq619, seq42, seq192, seq71, Node721, Node719, Node717, seq82, Node716, seq66, Node715, Node713, Node711, seq406, seq446, Node726, Node710, seq518, seq304, seq275, seq309, seq383, seq524, Node744, seq297, Node743, Node741, seq123, seq100, seq31, seq394, Node753, Node751, seq434, seq3, Node758, seq412, Node757, seq209, Node756, Node750, Node748, Node740, seq75, seq606, Node764, seq452, Node763, Node739, seq285, seq419, Node768, Node738, seq18, seq280, Node771, Node737, seq13, seq54, Node774, Node736, Node734, seq371, Node733, Node731, Node729, Node709, seq459, seq584, Node780, seq111, seq221, Node783, Node779, seq59, Node778, Node708, seq2, seq1, Node787, Node707, seq359, seq47, seq168, Node793, seq389, seq401, Node796, Node792, Node790, Node706, seq89, seq291, seq118, seq179, Node804, seq495, seq593, Node807, Node803, Node801, Node799, Node705, seq175, seq440, Node812, seq465, seq506, Node815, Node811, seq268, Node810, Node704, Node694, seq35, seq512, seq105, seq162, Node825, Node823, Node821, seq216, seq424, Node829, seq613, seq137, seq530, Node834, Node832, Node828, Node820, seq201, seq577, Node837, Node819, Node693, Node691, seq493, seq85, seq478, seq203, seq462, seq33, seq311, Node853, Node851, Node849, Node847, seq172, seq437, Node857, seq265, seq214, seq131, seq526, Node864, Node862, Node860, Node856, Node846, seq91, seq574, seq56, seq580, Node875, seq456, seq307, seq583, Node881, Node879, seq109, seq193, Node884, Node878, Node874, seq486, seq409, seq74, seq604, Node894, Node892, Node890, seq23, seq277, Node898, seq610, Node897, Node889, seq374, seq197, seq450, Node906, Node904, seq52, seq385, seq398, Node914, seq45, seq165, Node917, Node913, seq294, seq380, seq520, Node922, Node920, Node912, seq368, seq184, seq599, Node928, seq26, seq392, Node934, seq282, seq415, Node937, Node933, seq98, Node932, seq431, Node931, Node927, Node925, Node911, Node909, Node903, seq300, seq427, Node943, seq62, seq616, seq182, seq39, seq211, seq500, Node956, Node954, Node952, Node950, Node948, seq78, Node947, seq16, Node946, Node942, Node902, Node888, seq515, seq421, seq10, seq122, Node966, seq272, seq403, seq442, Node972, Node970, seq152, Node969, Node965, Node963, Node961, Node887, Node873, seq356, seq503, seq509, seq103, seq158, Node982, Node980, Node978, Node976, Node872, Node870, seq362, seq128, seq468, Node987, Node985, Node869, Node867, Node845, Node843, Node841, seq587, seq176, seq114, seq288, Node994, Node992, Node990, Node840, Node690, Node390, Node222, seq290, seq116, seq180, Node1003, Node1001, seq87, seq494, seq591, Node1008, Node1006, Node1000, seq173, seq439, Node1013, seq314, seq517, Node1017, seq504, seq405, seq445, Node1024, seq458, seq110, seq195, Node1030, Node1028, seq308, seq588, Node1033, Node1027, Node1023, Node1021, seq364, seq470, seq130, seq156, Node1041, Node1039, Node1037, seq411, seq76, seq607, Node1049, Node1047, seq423, seq217, Node1052, Node1046, seq377, seq612, seq135, seq527, Node1059, Node1057, Node1055, Node1045, seq481, seq106, seq160, Node1064, Node1062, Node1044, Node1036, Node1020, Node1016, Node1012, seq65, seq274, Node1070, seq302, seq428, Node1073, Node1069, seq12, seq600, seq186, Node1083, Node1081, seq370, Node1080, seq29, seq395, Node1090, seq284, seq417, Node1093, Node1089, seq99, Node1088, seq433, Node1087, Node1079, seq48, seq167, Node1100, seq388, seq400, Node1103, Node1099, seq60, seq381, seq523, Node1108, Node1106, Node1098, Node1078, seq200, seq488, seq189, seq41, seq618, Node1118, Node1116, Node1114, Node1112, seq19, seq451, Node1121, Node1111, Node1077, seq206, seq24, Node1126, seq124, Node1125, seq53, seq81, Node1130, Node1124, Node1076, Node1068, seq358, seq511, Node1134, seq296, seq36, seq92, Node1139, Node1137, Node1133, Node1067, Node1011, Node999, seq269, seq576, Node1142, Node998, seq464, Node997, Node221, Node75, seq482, Node74, seq461, Node73, seq312, Node72, seq436, seq198, seq573, Node1152, Node1150, seq170, Node1149, Node71, seq34, seq620, Node1158, seq90, Node1157, seq361, seq127, seq153, Node1165, seq84, seq467, Node1168, Node1164, Node1162, Node1156, Node70, Node60, seq477, seq525, seq132, seq609, Node1175, Node1173, Node1171, Node59, seq408, seq72, seq79, seq603, Node1184, Node1182, Node1180, seq63, seq485, Node1188, seq281, seq22, seq278, Node1195, Node1193, seq188, seq497, seq615, seq499, Node1203, Node1201, Node1199, seq68, seq38, seq208, Node1208, Node1206, Node1198, Node1192, seq373, Node1191, Node1187, Node1179, seq205, seq50, seq183, seq598, Node1217, seq9, seq120, Node1220, Node1216, Node1214, Node1212, Node1178, Node58, Node48, Node32, Node18, Node16, seq14, seq299, seq426, Node1225, Node1223, Node15, seq378, seq521, Node1228, Node14, seq44, seq164, Node1232, seq386, seq397, Node1235, Node1231`
+####Optimization precision settings for preliminary fits
+1. [**standard**] [Default] Use standard optimization settings.
+2. [**reduced**] Cruder optimizations settings for faster fitting of preliminary models
+>Please choose an option (or press q to cancel selection):1
+### Obtaining branch lengths and nucleotide substitution biases under the nucleotide GTR model
+>Use/Save parameter estimates from 'initial-guess' model fits (`/Users/fred/Downloads/`) null
+####Reduce zero-length branches
+1. [**Yes**] Automatically delete internal zero-length branches for computational efficiency (will not affect results otherwise)
+2. [**Constrain**] Keep zero-length branches, but constrain their values to 0
+3. [**No**] Keep all branches
+>Please choose an option (or press q to cancel selection):1
+### Deleted 106 zero-length internal branches: `Node1, Node1003, Node103, Node1041, Node108, Node1080, Node1083, Node1088, Node1112, Node1118, Node112, Node1121, Node1124, Node1125, Node1130, Node1182, Node1191, Node1201, Node1203, Node1206, Node1208, Node128, Node145, Node152, Node155, Node162, Node163, Node168, Node179, Node194, Node199, Node202, Node206, Node237, Node238, Node239, Node270, Node274, Node278, Node282, Node303, Node361, Node370, Node375, Node414, Node418, Node434, Node444, Node446, Node462, Node467, Node472, Node473, Node480, Node484, Node488, Node501, Node556, Node558, Node563, Node581, Node583, Node592, Node594, Node595, Node596, Node611, Node64, Node642, Node679, Node709, Node715, Node716, Node721, Node729, Node734, Node737, Node738, Node739, Node740, Node748, Node750, Node756, Node757, Node763, Node771, Node804, Node810, Node853, Node887, Node89, Node90, Node912, Node932, Node933, Node94, Node947, Node95, Node952, Node954, Node956, Node96, Node969, Node97, Node99, Node998`
+* Log(L) = -78293.82, AIC-c = 159078.99 (1245 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site) 43.867
+### Obtaining the global omega estimate based on relative GTR branch lengths and nucleotide substitution biases
+* Log(L) = -74528.70, AIC-c = 151352.82 (1146 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site) 50.061
+* non-synonymous/synonymous rate ratio for *test* =   0.2033
+####Perform branch length re-optimization under the full codon model
+1. [**Yes**] [Default] Perform branch length re-optimization under the full codon model
+2. [**No**] Skip branch length re-optimization under the full codon model (faster but less precise)
+>Please choose an option (or press q to cancel selection):1
+### Improving branch lengths, nucleotide substitution biases, and global dN/dS ratios under a full codon model
+* Log(L) = -74105.61, AIC-c = 150506.65 (1146 estimated parameters)
+* 1 partition. Total tree length by partition (subs/site) 74.079
+* non-synonymous/synonymous rate ratio for *test* =   0.1452
+### For partition 1 these sites are significant at p <=0.1
+|     Codon      |   Partition    |     alpha      |      beta      |      LRT       |Selection detected?|
+|:--------------:|:--------------:|:--------------:|:--------------:|:--------------:|:-----------------:|
+|       15       |       1        |       98.926   |        0.000   |        3.465   |  Neg. p = 0.0588  |
+|       16       |       1        |    10000.000   |        0.029   |       25.113   |  Neg. p = 0.0196  |
+|       17       |       1        |        1.176   |        0.194   |       12.524   |  Neg. p = 0.0196  |
+|       18       |       1        |        1.013   |        0.214   |        2.448   |  Neg. p = 0.0980  |
+|       19       |       1        |        0.602   |        0.098   |        3.892   |  Neg. p = 0.0196  |
+|       21       |       1        |        2.069   |        0.260   |       11.928   |  Neg. p = 0.0196  |
+|       22       |       1        |        0.686   |        0.099   |        5.646   |  Neg. p = 0.0784  |
+|       24       |       1        |        0.960   |        0.139   |        4.586   |  Neg. p = 0.0588  |
+|       25       |       1        |        1.382   |        0.317   |        3.423   |  Neg. p = 0.0980  |
+|       28       |       1        |        1.833   |        0.101   |       25.921   |  Neg. p = 0.0196  |
+|       29       |       1        |        0.846   |        0.060   |       13.940   |  Neg. p = 0.0196  |
+|       30       |       1        |        1.075   |        0.126   |       11.336   |  Neg. p = 0.0196  |
+|       32       |       1        |        0.878   |        0.031   |       22.250   |  Neg. p = 0.0196  |
+|       34       |       1        |        0.711   |        0.226   |        3.291   |  Neg. p = 0.0980  |
+|       35       |       1        |        0.955   |        0.333   |        5.556   |  Neg. p = 0.0196  |
+|       36       |       1        |        1.886   |        0.237   |       23.736   |  Neg. p = 0.0196  |
+|       38       |       1        |        1.381   |        0.081   |        3.256   |  Neg. p = 0.0980  |
+|       93       |       1        |        1.676   |        0.110   |       10.528   |  Neg. p = 0.0196  |
+|       94       |       1        |        1.126   |        0.065   |       16.487   |  Neg. p = 0.0196  |
+|       95       |       1        |        0.673   |        0.117   |        9.194   |  Neg. p = 0.0196  |
+|       96       |       1        |        1.053   |        0.182   |       10.271   |  Neg. p = 0.0196  |
+|       97       |       1        |        1.442   |        0.287   |       13.955   |  Neg. p = 0.0196  |
+|       98       |       1        |        0.723   |        0.168   |        6.238   |  Neg. p = 0.0196  |
+|       99       |       1        |        0.866   |        0.214   |        6.005   |  Neg. p = 0.0588  |
+|      101       |       1        |        1.235   |        0.339   |        6.929   |  Neg. p = 0.0196  |
+|      102       |       1        |        0.696   |        0.076   |       10.272   |  Neg. p = 0.0196  |
+|      103       |       1        |        0.638   |        0.132   |        4.859   |  Neg. p = 0.0784  |
+|      104       |       1        |        0.765   |        0.228   |        3.484   |  Neg. p = 0.0784  |
+|      105       |       1        |        1.458   |        0.135   |        7.417   |  Neg. p = 0.0196  |
+|      106       |       1        |        0.955   |        0.158   |        3.920   |  Neg. p = 0.0980  |
+|      107       |       1        |        1.092   |        0.132   |        6.443   |  Neg. p = 0.0196  |
+|      108       |       1        |        1.411   |        0.181   |        4.284   |  Neg. p = 0.0392  |
+|      109       |       1        |        3.159   |        0.130   |       13.312   |  Neg. p = 0.0196  |
+|      111       |       1        |        0.704   |        0.000   |        3.802   |  Neg. p = 0.0980  |
+|      114       |       1        |        1.215   |        0.093   |       19.146   |  Neg. p = 0.0196  |
+|      115       |       1        |        0.882   |        0.128   |        9.108   |  Neg. p = 0.0196  |
+|      116       |       1        |        1.213   |        0.320   |        7.548   |  Neg. p = 0.0392  |
+|      117       |       1        |        1.047   |        0.383   |        3.031   |  Neg. p = 0.0588  |
+|      118       |       1        |        0.935   |        0.176   |       12.432   |  Neg. p = 0.0196  |
+|      119       |       1        |        0.695   |        0.249   |        3.296   |  Neg. p = 0.0980  |
+|      120       |       1        |        1.467   |        0.187   |       20.368   |  Neg. p = 0.0196  |
+|      121       |       1        |        0.896   |        0.301   |        4.914   |  Neg. p = 0.0588  |
+|      122       |       1        |        1.405   |        0.172   |       22.941   |  Neg. p = 0.0196  |
+|      139       |       1        |        1.559   |        0.303   |       12.835   |  Neg. p = 0.0196  |
+|      140       |       1        |        0.935   |        0.321   |        5.452   |  Neg. p = 0.0588  |
+|      141       |       1        |        0.530   |        0.161   |        4.565   |  Neg. p = 0.0980  |
+|      143       |       1        |        0.927   |        0.387   |        4.478   |  Neg. p = 0.0784  |
+|      153       |       1        |        1.285   |        0.074   |       13.433   |  Neg. p = 0.0196  |
+|      154       |       1        |        0.679   |        0.168   |        2.593   |  Neg. p = 0.0784  |
+|      155       |       1        |        2.323   |        0.182   |        7.091   |  Neg. p = 0.0588  |
+|      156       |       1        |        1.027   |        0.056   |       10.960   |  Neg. p = 0.0196  |
+|      157       |       1        |        1.647   |        0.204   |       11.129   |  Neg. p = 0.0196  |
+|      159       |       1        |        1.056   |        0.145   |        8.216   |  Neg. p = 0.0196  |
+|      160       |       1        |        1.225   |        0.322   |        4.744   |  Neg. p = 0.0196  |
+|      161       |       1        |        1.510   |        0.176   |       11.462   |  Neg. p = 0.0196  |
+|      164       |       1        |        1.283   |        0.218   |        3.892   |  Neg. p = 0.0588  |
+|      168       |       1        |        0.952   |        0.053   |        7.364   |  Neg. p = 0.0392  |
+|      171       |       1        |        2.327   |        0.000   |        8.481   |  Neg. p = 0.0196  |
+|      173       |       1        |        0.992   |        0.000   |        3.197   |  Neg. p = 0.0980  |
+|      174       |       1        |        2.761   |        0.000   |       10.113   |  Neg. p = 0.0196  |
+|      175       |       1        |        2.032   |        0.000   |        7.726   |  Neg. p = 0.0196  |
+|      182       |       1        |        1.089   |        0.000   |        5.140   |  Neg. p = 0.0588  |
+|      184       |       1        |        1.233   |        0.000   |        6.252   |  Neg. p = 0.0196  |
+|      187       |       1        |        1.500   |        0.065   |        9.227   |  Neg. p = 0.0196  |
+|      188       |       1        |        1.182   |        0.140   |        7.105   |  Neg. p = 0.0196  |
+|      189       |       1        |        1.049   |        0.116   |       16.033   |  Neg. p = 0.0196  |
+|      190       |       1        |        0.862   |        0.368   |        3.237   |  Neg. p = 0.0588  |
+|      191       |       1        |        0.989   |        0.280   |        7.258   |  Neg. p = 0.0196  |
+|      193       |       1        |        0.970   |        0.150   |       13.906   |  Neg. p = 0.0196  |
+|      194       |       1        |        0.939   |        0.106   |       16.818   |  Neg. p = 0.0196  |
+|      195       |       1        |        1.149   |        0.136   |       21.092   |  Neg. p = 0.0196  |
+|      198       |       1        |        1.021   |        0.186   |       12.733   |  Neg. p = 0.0196  |
+|      199       |       1        |        0.673   |        0.155   |        7.603   |  Neg. p = 0.0196  |
+|      200       |       1        |        1.410   |        0.309   |       15.286   |  Neg. p = 0.0196  |
+|      201       |       1        |        1.019   |        0.120   |       17.999   |  Neg. p = 0.0196  |
+|      204       |       1        |        1.312   |        0.115   |       26.025   |  Neg. p = 0.0196  |
+|      205       |       1        |        0.604   |        0.168   |        6.231   |  Neg. p = 0.0196  |
+|      206       |       1        |        1.144   |        0.221   |       12.708   |  Neg. p = 0.0196  |
+|      207       |       1        |        0.791   |        0.361   |        2.906   |  Neg. p = 0.0980  |
+|      209       |       1        |        2.689   |        0.449   |        5.595   |  Neg. p = 0.0392  |
+|      210       |       1        |        1.341   |        0.000   |       14.236   |  Neg. p = 0.0196  |
+|      211       |       1        |        0.544   |        0.026   |        3.070   |  Neg. p = 0.0588  |
+|      212       |       1        |        2.106   |        0.018   |       17.322   |  Neg. p = 0.0196  |
+|      213       |       1        |        1.128   |        0.065   |        7.978   |  Neg. p = 0.0392  |
+|      215       |       1        |        4.200   |        0.176   |       13.869   |  Neg. p = 0.0196  |
+|      217       |       1        |        0.665   |        0.010   |        7.654   |  Neg. p = 0.0588  |
+|      218       |       1        |        2.089   |        0.106   |       19.232   |  Neg. p = 0.0196  |
+|      219       |       1        |        1.892   |        0.088   |       13.813   |  Neg. p = 0.0196  |
+|      220       |       1        |        2.122   |        0.273   |       24.403   |  Neg. p = 0.0196  |
+|      221       |       1        |        1.439   |        0.092   |       24.295   |  Neg. p = 0.0196  |
+|      223       |       1        |        1.058   |        0.197   |        9.958   |  Neg. p = 0.0196  |
+|      224       |       1        |        0.698   |        0.202   |        3.611   |  Neg. p = 0.0980  |
+|      225       |       1        |        0.671   |        0.154   |        4.766   |  Neg. p = 0.0588  |
+|      226       |       1        |        1.393   |        0.231   |        7.971   |  Neg. p = 0.0196  |
+|      227       |       1        |        0.822   |        0.218   |        5.295   |  Neg. p = 0.0392  |
+|      228       |       1        |        1.784   |        0.233   |       21.998   |  Neg. p = 0.0196  |
+|      230       |       1        |        1.242   |        0.142   |       15.050   |  Neg. p = 0.0196  |
+|      231       |       1        |        2.087   |        0.060   |       37.247   |  Neg. p = 0.0196  |
+|      233       |       1        |        0.672   |        0.086   |        7.924   |  Neg. p = 0.0196  |
+|      234       |       1        |        1.235   |        0.072   |       19.821   |  Neg. p = 0.0196  |
+|      235       |       1        |        1.037   |        0.122   |        8.291   |  Neg. p = 0.0196  |
+|      236       |       1        |        0.995   |        0.154   |        5.506   |  Neg. p = 0.0588  |
+|      237       |       1        |        1.042   |        0.101   |       13.992   |  Neg. p = 0.0196  |
+|      238       |       1        |        2.054   |        0.036   |       43.929   |  Neg. p = 0.0196  |
+|      240       |       1        |        0.856   |        0.268   |        3.884   |  Neg. p = 0.0784  |
+|      241       |       1        |        1.422   |        0.271   |       10.120   |  Neg. p = 0.0196  |
+|      242       |       1        |        1.427   |        0.130   |       14.070   |  Neg. p = 0.0196  |
+|      243       |       1        |        1.038   |        0.297   |        5.414   |  Neg. p = 0.0980  |
+|      244       |       1        |        1.237   |        0.251   |       10.188   |  Neg. p = 0.0196  |
+|      245       |       1        |        0.990   |        0.141   |       10.823   |  Neg. p = 0.0196  |
+|      248       |       1        |        0.917   |        0.107   |       13.518   |  Neg. p = 0.0196  |
+|      249       |       1        |        0.803   |        0.034   |       20.709   |  Neg. p = 0.0196  |
+|      250       |       1        |        1.436   |        0.182   |       20.157   |  Neg. p = 0.0196  |
+|      251       |       1        |        1.252   |        0.216   |       11.696   |  Neg. p = 0.0196  |
+|      252       |       1        |        0.393   |        0.055   |        3.112   |  Neg. p = 0.0588  |
+|      253       |       1        |        0.844   |        0.144   |        8.927   |  Neg. p = 0.0196  |
+|      254       |       1        |        1.110   |        0.295   |        5.525   |  Neg. p = 0.0196  |
+|      255       |       1        |        2.029   |        0.127   |       18.902   |  Neg. p = 0.0196  |
+|      278       |       1        |        1.468   |        0.124   |       28.228   |  Neg. p = 0.0196  |
+|      279       |       1        |        1.416   |        0.126   |       28.517   |  Neg. p = 0.0196  |
+|      281       |       1        |        1.498   |        0.057   |       30.019   |  Neg. p = 0.0196  |
+|      282       |       1        |        1.338   |        0.079   |       29.108   |  Neg. p = 0.0196  |
+|      283       |       1        |        0.498   |        0.114   |        6.061   |  Neg. p = 0.0196  |
+|      285       |       1        |        1.373   |        0.314   |       11.017   |  Neg. p = 0.0196  |
+|      286       |       1        |        0.970   |        0.030   |       24.666   |  Neg. p = 0.0196  |
+|      287       |       1        |        1.105   |        0.127   |       18.488   |  Neg. p = 0.0196  |
+|      288       |       1        |        1.451   |        0.089   |       35.468   |  Neg. p = 0.0196  |
+|      289       |       1        |        1.221   |        0.065   |       28.481   |  Neg. p = 0.0196  |
+|      290       |       1        |        0.649   |        0.165   |        5.295   |  Neg. p = 0.0392  |
+|      291       |       1        |        1.358   |        0.065   |       28.637   |  Neg. p = 0.0196  |
+|      292       |       1        |        0.693   |        0.031   |       19.924   |  Neg. p = 0.0196  |
+|      294       |       1        |        1.038   |        0.154   |        8.492   |  Neg. p = 0.0196  |
+|      295       |       1        |        1.298   |        0.136   |       13.931   |  Neg. p = 0.0196  |
+|      297       |       1        |        0.874   |        0.166   |        6.051   |  Neg. p = 0.0392  |
+|      298       |       1        |        1.143   |        0.209   |       11.740   |  Neg. p = 0.0196  |
+|      299       |       1        |        1.049   |        0.092   |       17.866   |  Neg. p = 0.0196  |
+|      300       |       1        |        1.106   |        0.088   |       20.635   |  Neg. p = 0.0196  |
+|      301       |       1        |        1.274   |        0.122   |       23.674   |  Neg. p = 0.0196  |
+|      302       |       1        |        0.845   |        0.264   |        5.833   |  Neg. p = 0.0196  |
+|      303       |       1        |        1.202   |        0.165   |       18.159   |  Neg. p = 0.0196  |
+|      304       |       1        |        0.802   |        0.076   |       15.123   |  Neg. p = 0.0196  |
+|      306       |       1        |        1.789   |        0.152   |        4.483   |  Neg. p = 0.0588  |
+|      314       |       1        |        1.670   |        0.123   |        6.174   |  Neg. p = 0.0392  |
+|      315       |       1        |        0.599   |        0.052   |        5.498   |  Neg. p = 0.0196  |
+|      316       |       1        |        0.772   |        0.025   |        6.574   |  Neg. p = 0.0196  |
+|      317       |       1        |        1.428   |        0.161   |        6.037   |  Neg. p = 0.0196  |
+|      318       |       1        |       16.202   |        0.207   |        8.360   |  Neg. p = 0.0196  |
+|      322       |       1        |        1.088   |        0.196   |        9.027   |  Neg. p = 0.0196  |
+|      323       |       1        |        0.782   |        0.278   |        3.196   |  Neg. p = 0.0980  |
+|      324       |       1        |        0.660   |        0.010   |        9.804   |  Neg. p = 0.0196  |
+|      325       |       1        |        0.547   |        0.101   |        6.110   |  Neg. p = 0.0588  |
+|      328       |       1        |        0.513   |        0.111   |        5.947   |  Neg. p = 0.0784  |
+|      329       |       1        |        1.314   |        0.123   |       16.621   |  Neg. p = 0.0196  |
+|      330       |       1        |        0.725   |        0.095   |       10.570   |  Neg. p = 0.0196  |
+|      333       |       1        |        1.107   |        0.134   |       17.084   |  Neg. p = 0.0196  |
+|      334       |       1        |        1.075   |        0.151   |       16.172   |  Neg. p = 0.0196  |
+|      335       |       1        |        0.738   |        0.185   |        6.414   |  Neg. p = 0.0196  |
+|      336       |       1        |        1.140   |        0.078   |       24.799   |  Neg. p = 0.0196  |
+|      354       |       1        |        0.706   |        0.198   |        5.606   |  Neg. p = 0.0196  |
+|      355       |       1        |        1.099   |        0.112   |       18.439   |  Neg. p = 0.0196  |
+|      357       |       1        |        0.877   |        0.126   |       11.704   |  Neg. p = 0.0196  |
+|      358       |       1        |        1.419   |        0.136   |       27.701   |  Neg. p = 0.0196  |
+|      360       |       1        |        1.389   |        0.089   |       22.481   |  Neg. p = 0.0196  |
+|      361       |       1        |        1.181   |        0.087   |       25.926   |  Neg. p = 0.0196  |
+|      362       |       1        |        1.107   |        0.069   |       23.486   |  Neg. p = 0.0196  |
+|      363       |       1        |        1.658   |        0.171   |       28.782   |  Neg. p = 0.0196  |
+|      364       |       1        |        0.999   |        0.117   |       18.521   |  Neg. p = 0.0196  |
+|      365       |       1        |        1.088   |        0.136   |       19.346   |  Neg. p = 0.0196  |
+|      366       |       1        |        1.250   |        0.185   |       15.219   |  Neg. p = 0.0196  |
+|      367       |       1        |        0.904   |        0.118   |       13.567   |  Neg. p = 0.0196  |
+|      369       |       1        |        0.434   |        0.097   |        5.410   |  Neg. p = 0.0196  |
+|      370       |       1        |        1.005   |        0.077   |       16.054   |  Neg. p = 0.0196  |
+|      371       |       1        |        1.106   |        0.124   |       16.850   |  Neg. p = 0.0196  |
+|      372       |       1        |        0.609   |        0.091   |       11.156   |  Neg. p = 0.0196  |
+|      373       |       1        |        1.519   |        0.185   |       22.237   |  Neg. p = 0.0196  |
+|      374       |       1        |        1.487   |        0.082   |       13.836   |  Neg. p = 0.0196  |
+|      376       |       1        |        1.487   |        0.153   |        6.763   |  Neg. p = 0.0588  |
+|      377       |       1        |        2.677   |        0.155   |       22.255   |  Neg. p = 0.0196  |
+|      379       |       1        |        2.001   |        0.270   |        6.705   |  Neg. p = 0.0196  |
+|      380       |       1        |        3.342   |        0.168   |       28.104   |  Neg. p = 0.0196  |
+|      381       |       1        |        2.495   |        0.194   |       15.971   |  Neg. p = 0.0196  |
+|      384       |       1        |        1.606   |        0.189   |        4.200   |  Neg. p = 0.0196  |
+|      386       |       1        |        2.547   |        0.197   |       13.334   |  Neg. p = 0.0196  |
+|      387       |       1        |        3.342   |        0.094   |       14.318   |  Neg. p = 0.0196  |
+|      388       |       1        |        0.843   |        0.097   |        2.384   |  Neg. p = 0.0980  |
+|      390       |       1        |        1.151   |        0.101   |        8.202   |  Neg. p = 0.0196  |
+|      391       |       1        |        0.948   |        0.076   |        4.550   |  Neg. p = 0.0588  |
+|      392       |       1        |        1.199   |        0.183   |        2.381   |  Neg. p = 0.0980  |
+|      393       |       1        |        1.480   |        0.022   |       12.180   |  Neg. p = 0.0196  |
+|      394       |       1        |        2.415   |        0.162   |       12.695   |  Neg. p = 0.0196  |
+|      395       |       1        |        0.989   |        0.000   |       15.581   |  Neg. p = 0.0196  |
+|      397       |       1        |        1.129   |        0.185   |        4.712   |  Neg. p = 0.0588  |
+|      399       |       1        |        0.799   |        0.091   |        5.177   |  Neg. p = 0.0588  |
+|      400       |       1        |        0.591   |        0.062   |        8.764   |  Neg. p = 0.0196  |
+|      401       |       1        |        1.377   |        0.076   |       22.929   |  Neg. p = 0.0196  |
+|      402       |       1        |        1.157   |        0.101   |       11.733   |  Neg. p = 0.0196  |
+|      403       |       1        |        0.768   |        0.115   |       10.071   |  Neg. p = 0.0392  |
+|      404       |       1        |        1.513   |        0.074   |       30.409   |  Neg. p = 0.0196  |
+|      405       |       1        |        1.074   |        0.152   |       13.770   |  Neg. p = 0.0196  |
+|      406       |       1        |        1.232   |        0.087   |       21.807   |  Neg. p = 0.0196  |
+|      407       |       1        |        1.220   |        0.098   |       14.073   |  Neg. p = 0.0196  |
+|      409       |       1        |        0.972   |        0.104   |       11.234   |  Neg. p = 0.0196  |
+|      410       |       1        |        1.607   |        0.363   |       14.153   |  Neg. p = 0.0196  |
+|      411       |       1        |        1.393   |        0.116   |       24.331   |  Neg. p = 0.0196  |
+|      439       |       1        |        1.240   |        0.251   |       13.531   |  Neg. p = 0.0196  |
+|      443       |       1        |        1.781   |        0.173   |       28.393   |  Neg. p = 0.0196  |
+|      444       |       1        |        0.648   |        0.205   |        5.435   |  Neg. p = 0.0196  |
+|      447       |       1        |        1.305   |        0.199   |       15.491   |  Neg. p = 0.0196  |
+|      448       |       1        |        1.892   |        0.371   |       14.624   |  Neg. p = 0.0196  |
+|      455       |       1        |        0.284   |        0.000   |        2.414   |  Neg. p = 0.0980  |
+|      456       |       1        |        1.911   |        0.000   |       11.583   |  Neg. p = 0.0196  |
+|      457       |       1        |        0.513   |        0.000   |        4.293   |  Neg. p = 0.0980  |
+|      459       |       1        |        0.468   |        0.109   |        6.636   |  Neg. p = 0.0196  |
+|      460       |       1        |        1.474   |        0.070   |       32.294   |  Neg. p = 0.0196  |
+|      461       |       1        |        0.720   |        0.032   |       24.347   |  Neg. p = 0.0196  |
+|      462       |       1        |        0.962   |        0.089   |       17.715   |  Neg. p = 0.0196  |
+|      463       |       1        |        1.182   |        0.274   |       11.778   |  Neg. p = 0.0196  |
+|      464       |       1        |        0.667   |        0.084   |       13.008   |  Neg. p = 0.0196  |
+|      465       |       1        |        1.466   |        0.285   |       14.522   |  Neg. p = 0.0196  |
+|      466       |       1        |        0.512   |        0.130   |        4.081   |  Neg. p = 0.0392  |
+|      467       |       1        |        0.972   |        0.036   |        8.369   |  Neg. p = 0.0196  |
+|      468       |       1        |        4.118   |        0.093   |       22.603   |  Neg. p = 0.0196  |
+|      469       |       1        |        0.907   |        0.069   |        6.207   |  Neg. p = 0.0588  |
+|      470       |       1        |        1.041   |        0.083   |       20.875   |  Neg. p = 0.0196  |
+|      471       |       1        |        1.196   |        0.409   |        6.648   |  Neg. p = 0.0196  |
+|      472       |       1        |        1.233   |        0.182   |       17.074   |  Neg. p = 0.0196  |
+|      473       |       1        |        1.294   |        0.055   |       29.704   |  Neg. p = 0.0196  |
+|      474       |       1        |        0.646   |        0.230   |        2.940   |  Neg. p = 0.0980  |
+|      475       |       1        |        0.684   |        0.056   |       18.249   |  Neg. p = 0.0196  |
+|      476       |       1        |        0.891   |        0.238   |        6.381   |  Neg. p = 0.0392  |
+|      477       |       1        |        1.636   |        0.446   |       10.817   |  Neg. p = 0.0196  |
+|      492       |       1        |        2.165   |        0.239   |       11.596   |  Neg. p = 0.0392  |
+|      496       |       1        |        0.914   |        0.086   |        6.145   |  Neg. p = 0.0196  |
+|      498       |       1        |        1.268   |        0.092   |        9.466   |  Neg. p = 0.0196  |
+|      499       |       1        |        0.687   |        0.049   |        6.087   |  Neg. p = 0.0392  |
+|      500       |       1        |        1.073   |        0.036   |       13.974   |  Neg. p = 0.0196  |
+|      501       |       1        |        0.738   |        0.056   |        4.466   |  Neg. p = 0.0392  |
+|      502       |       1        |        1.011   |        0.040   |       13.990   |  Neg. p = 0.0196  |
+|      503       |       1        |        1.326   |        0.096   |        6.561   |  Neg. p = 0.0196  |
+|      504       |       1        |        1.900   |        0.437   |        9.302   |  Neg. p = 0.0392  |
+|      505       |       1        |        1.558   |        0.288   |        8.996   |  Neg. p = 0.0196  |
+|      506       |       1        |        1.622   |        0.305   |       13.206   |  Neg. p = 0.0196  |
+|      507       |       1        |        1.083   |        0.360   |        3.542   |  Neg. p = 0.0588  |
+|      508       |       1        |        0.941   |        0.240   |        3.014   |  Neg. p = 0.0980  |
+|      511       |       1        |        1.153   |        0.033   |       24.270   |  Neg. p = 0.0196  |
+|      512       |       1        |        1.416   |        0.033   |       32.127   |  Neg. p = 0.0196  |
+|      513       |       1        |        1.190   |        0.062   |       16.197   |  Neg. p = 0.0196  |
+|      514       |       1        |        1.011   |        0.080   |       12.275   |  Neg. p = 0.0196  |
+|      515       |       1        |        0.741   |        0.225   |        3.654   |  Neg. p = 0.0980  |
+|      516       |       1        |        1.272   |        0.157   |        5.512   |  Neg. p = 0.0392  |
+|      517       |       1        |        0.938   |        0.112   |       10.044   |  Neg. p = 0.0588  |
+|      518       |       1        |        1.173   |        0.096   |       12.206   |  Neg. p = 0.0196  |
+|      520       |       1        |        1.263   |        0.053   |       32.424   |  Neg. p = 0.0196  |
+|      521       |       1        |        0.670   |        0.064   |       10.799   |  Neg. p = 0.0196  |
+|      523       |       1        |        1.030   |        0.101   |       17.582   |  Neg. p = 0.0196  |
+|      551       |       1        |        1.442   |        0.000   |       11.728   |  Neg. p = 0.0196  |
+|      552       |       1        |        1.490   |        0.059   |       24.530   |  Neg. p = 0.0196  |
+|      553       |       1        |        1.583   |        0.083   |       32.293   |  Neg. p = 0.0196  |
+|      554       |       1        |        0.535   |        0.068   |        7.644   |  Neg. p = 0.0392  |
+|      556       |       1        |        1.604   |        0.057   |       43.302   |  Neg. p = 0.0196  |
+|      557       |       1        |        1.211   |        0.042   |       35.203   |  Neg. p = 0.0196  |
+|      558       |       1        |        1.768   |        0.057   |       50.026   |  Neg. p = 0.0196  |
+|      559       |       1        |        0.980   |        0.071   |       18.550   |  Neg. p = 0.0196  |
+|      560       |       1        |        0.970   |        0.478   |        2.849   |  Neg. p = 0.0784  |
+|      561       |       1        |        1.553   |        0.076   |       39.252   |  Neg. p = 0.0196  |
+|      562       |       1        |        1.455   |        0.173   |       16.462   |  Neg. p = 0.0196  |
+|      564       |       1        |        1.941   |        0.045   |       63.145   |  Neg. p = 0.0196  |
+|      565       |       1        |        1.199   |        0.088   |       19.714   |  Neg. p = 0.0196  |
+|      566       |       1        |        0.886   |        0.181   |        7.631   |  Neg. p = 0.0392  |
+|      567       |       1        |        1.196   |        0.409   |        5.762   |  Neg. p = 0.0392  |
+|      568       |       1        |        0.616   |        0.173   |        5.124   |  Neg. p = 0.0588  |
+|      569       |       1        |        0.743   |        0.134   |       10.027   |  Neg. p = 0.0196  |
+|      570       |       1        |        1.588   |        0.233   |       17.844   |  Neg. p = 0.0196  |
+|      571       |       1        |        0.888   |        0.293   |        6.092   |  Neg. p = 0.0196  |
+|      572       |       1        |        1.370   |        0.045   |       38.742   |  Neg. p = 0.0196  |
+|      573       |       1        |        0.984   |        0.048   |       26.300   |  Neg. p = 0.0196  |
+|      574       |       1        |        1.635   |        0.366   |       15.840   |  Neg. p = 0.0196  |
+|      575       |       1        |        0.888   |        0.092   |       15.574   |  Neg. p = 0.0196  |
+|      576       |       1        |        1.368   |        0.373   |        8.133   |  Neg. p = 0.0196  |
+|      578       |       1        |        1.524   |        0.052   |       42.172   |  Neg. p = 0.0196  |
+|      579       |       1        |        0.880   |        0.217   |        6.768   |  Neg. p = 0.0196  |
+|      580       |       1        |        1.312   |        0.191   |       21.033   |  Neg. p = 0.0196  |
+|      582       |       1        |        0.906   |        0.127   |        6.079   |  Neg. p = 0.0196  |
+|      583       |       1        |        1.246   |        0.100   |       19.399   |  Neg. p = 0.0196  |
+|      584       |       1        |        1.445   |        0.093   |       31.201   |  Neg. p = 0.0196  |
+|      585       |       1        |        0.851   |        0.128   |       10.535   |  Neg. p = 0.0196  |
+|      586       |       1        |        1.259   |        0.087   |       21.857   |  Neg. p = 0.0196  |
+|      587       |       1        |        0.943   |        0.066   |       15.730   |  Neg. p = 0.0196  |
+|      588       |       1        |        1.185   |        0.200   |        8.087   |  Neg. p = 0.0196  |
+|      589       |       1        |        1.332   |        0.190   |       12.160   |  Neg. p = 0.0196  |
+|      590       |       1        |        0.645   |        0.120   |        4.107   |  Neg. p = 0.0980  |
+|      591       |       1        |        1.051   |        0.177   |        8.428   |  Neg. p = 0.0392  |
+|      592       |       1        |        2.000   |        0.032   |       42.499   |  Neg. p = 0.0196  |
+|      593       |       1        |        2.191   |        0.281   |       17.318   |  Neg. p = 0.0196  |
+|      594       |       1        |        0.832   |        0.112   |        9.880   |  Neg. p = 0.0196  |
+|      595       |       1        |        0.434   |        0.061   |        5.719   |  Neg. p = 0.0196  |
+|      596       |       1        |        0.971   |        0.114   |        8.558   |  Neg. p = 0.0196  |
+|      597       |       1        |        0.619   |        0.033   |       11.910   |  Neg. p = 0.0196  |
+|      598       |       1        |        0.795   |        0.074   |       11.238   |  Neg. p = 0.0196  |
+|      599       |       1        |        0.623   |        0.096   |        6.018   |  Neg. p = 0.0392  |
+|      600       |       1        |        0.878   |        0.051   |       13.371   |  Neg. p = 0.0196  |
+|      601       |       1        |        2.336   |        0.142   |       24.233   |  Neg. p = 0.0196  |
+|      604       |       1        |        1.775   |        0.098   |       20.813   |  Neg. p = 0.0196  |
+|      605       |       1        |        0.932   |        0.104   |        8.092   |  Neg. p = 0.0392  |
+|      606       |       1        |        1.865   |        0.133   |       11.208   |  Neg. p = 0.0196  |
+|      607       |       1        |        0.949   |        0.078   |        8.874   |  Neg. p = 0.0196  |
+|      608       |       1        |        0.511   |        0.067   |        3.319   |  Neg. p = 0.0784  |
+|      610       |       1        |        1.431   |        0.096   |        9.188   |  Neg. p = 0.0196  |
+|      612       |       1        |        0.063   |        0.000   |        2.239   |  Neg. p = 0.0588  |
+|      620       |       1        |        3.621   |        0.000   |        4.242   |  Neg. p = 0.0588  |
+|      621       |       1        |        0.514   |        0.077   |        8.253   |  Neg. p = 0.0196  |
+|      622       |       1        |        0.918   |        0.180   |       10.399   |  Neg. p = 0.0196  |
+|      623       |       1        |        1.051   |        0.144   |       12.136   |  Neg. p = 0.0196  |
+|      624       |       1        |        0.968   |        0.099   |       15.767   |  Neg. p = 0.0196  |
+|      625       |       1        |        1.153   |        0.114   |       15.642   |  Neg. p = 0.0196  |
+|      626       |       1        |        1.480   |        0.155   |       22.812   |  Neg. p = 0.0196  |
+|      627       |       1        |        1.590   |        0.081   |       41.070   |  Neg. p = 0.0196  |
+|      628       |       1        |        0.842   |        0.077   |       18.587   |  Neg. p = 0.0196  |
+|      629       |       1        |        2.473   |        0.055   |       50.724   |  Neg. p = 0.0196  |
+|      630       |       1        |        1.077   |        0.063   |       25.274   |  Neg. p = 0.0196  |
+|      631       |       1        |        1.045   |        0.096   |       20.473   |  Neg. p = 0.0196  |
+|      632       |       1        |        0.651   |        0.127   |        7.211   |  Neg. p = 0.0196  |
+|      633       |       1        |        1.787   |        0.179   |       29.958   |  Neg. p = 0.0196  |
+|      634       |       1        |        0.835   |        0.051   |       19.218   |  Neg. p = 0.0196  |
+|      635       |       1        |        0.641   |        0.048   |       11.395   |  Neg. p = 0.0196  |
+|      636       |       1        |        1.154   |        0.115   |       20.154   |  Neg. p = 0.0196  |
+|      637       |       1        |        0.832   |        0.184   |        3.883   |  Neg. p = 0.0588  |
+|      638       |       1        |        1.726   |        0.356   |        7.235   |  Neg. p = 0.0196  |
+|      639       |       1        |        1.843   |        0.071   |       12.571   |  Neg. p = 0.0196  |
+|      640       |       1        |        1.085   |        0.098   |        7.170   |  Neg. p = 0.0196  |
+|      642       |       1        |        0.969   |        0.049   |       10.909   |  Neg. p = 0.0196  |
+|      644       |       1        |        0.580   |        0.000   |        5.240   |  Neg. p = 0.0392  |
+|      645       |       1        |        0.547   |        0.032   |        3.568   |  Neg. p = 0.0196  |
+|      646       |       1        |        2.253   |        0.048   |       17.036   |  Neg. p = 0.0196  |
+|      647       |       1        |        1.665   |        0.029   |        8.392   |  Neg. p = 0.0196  |
+|      649       |       1        |        0.405   |        0.030   |        3.879   |  Neg. p = 0.0980  |
+|      650       |       1        |        2.489   |        0.039   |       21.892   |  Neg. p = 0.0196  |
+|      652       |       1        |        2.278   |        0.065   |       16.795   |  Neg. p = 0.0196  |
+|      654       |       1        |        1.261   |        0.212   |       15.712   |  Neg. p = 0.0196  |
+|      655       |       1        |        1.008   |        0.091   |       21.733   |  Neg. p = 0.0196  |
+|      656       |       1        |        0.298   |        0.029   |        8.156   |  Neg. p = 0.0196  |
+|      657       |       1        |        0.721   |        0.140   |        9.365   |  Neg. p = 0.0392  |
+|      658       |       1        |        0.962   |        0.098   |       16.023   |  Neg. p = 0.0196  |
+|      659       |       1        |        0.901   |        0.040   |       27.179   |  Neg. p = 0.0196  |
+|      661       |       1        |        0.860   |        0.217   |        6.005   |  Neg. p = 0.0588  |
+|      662       |       1        |        0.863   |        0.079   |       17.984   |  Neg. p = 0.0196  |
+|      663       |       1        |        0.676   |        0.164   |        6.370   |  Neg. p = 0.0196  |
+|      664       |       1        |        0.895   |        0.102   |       16.809   |  Neg. p = 0.0196  |
+|      665       |       1        |        1.345   |        0.066   |       42.532   |  Neg. p = 0.0196  |
+|      671       |       1        |        1.075   |        0.091   |       18.229   |  Neg. p = 0.0196  |
+|      672       |       1        |        0.610   |        0.186   |        3.533   |  Neg. p = 0.0784  |
+|      673       |       1        |        0.770   |        0.025   |       22.110   |  Neg. p = 0.0196  |
+|      677       |       1        |        1.323   |        0.119   |       18.907   |  Neg. p = 0.0196  |
+|      678       |       1        |        2.604   |        0.101   |       35.467   |  Neg. p = 0.0196  |
+|      679       |       1        |        1.961   |        0.175   |       18.256   |  Neg. p = 0.0196  |
+|      680       |       1        |        1.942   |        0.142   |       23.700   |  Neg. p = 0.0196  |
+|      681       |       1        |        1.072   |        0.116   |       12.316   |  Neg. p = 0.0196  |
+|      682       |       1        |        0.720   |        0.091   |        7.524   |  Neg. p = 0.0196  |
+|      683       |       1        |        2.855   |        0.075   |       37.505   |  Neg. p = 0.0196  |
+|      684       |       1        |        1.314   |        0.320   |        3.707   |  Neg. p = 0.0392  |
+|      685       |       1        |        1.736   |        0.132   |        4.586   |  Neg. p = 0.0784  |
+|      686       |       1        |        0.924   |        0.166   |        8.873   |  Neg. p = 0.0196  |
+|      687       |       1        |        0.603   |        0.110   |        8.131   |  Neg. p = 0.0196  |
+|      690       |       1        |        1.041   |        0.223   |        5.945   |  Neg. p = 0.0196  |
+|      691       |       1        |        0.956   |        0.075   |       19.316   |  Neg. p = 0.0196  |
+|      692       |       1        |        0.808   |        0.092   |       16.313   |  Neg. p = 0.0196  |
+|      694       |       1        |        1.346   |        0.246   |       12.435   |  Neg. p = 0.0196  |
+|      695       |       1        |        1.028   |        0.098   |       22.648   |  Neg. p = 0.0196  |
+|      696       |       1        |        1.184   |        0.053   |       37.254   |  Neg. p = 0.0196  |
+|      704       |       1        |        1.681   |        0.000   |        7.316   |  Neg. p = 0.0392  |
+|      708       |       1        |        3.048   |        0.035   |       15.766   |  Neg. p = 0.0196  |
+|      709       |       1        |        3.340   |        0.060   |       13.973   |  Neg. p = 0.0196  |
+|      716       |       1        |        1.308   |        0.276   |        5.497   |  Neg. p = 0.0588  |
+|      717       |       1        |        0.752   |        0.069   |        6.817   |  Neg. p = 0.0196  |
+|      720       |       1        |        1.104   |        0.220   |        8.290   |  Neg. p = 0.0196  |
+|      721       |       1        |        1.280   |        0.088   |       22.159   |  Neg. p = 0.0196  |
+|      722       |       1        |        1.383   |        0.394   |       11.207   |  Neg. p = 0.0196  |
+|      724       |       1        |        1.250   |        0.256   |       10.795   |  Neg. p = 0.0196  |
+|      725       |       1        |        1.005   |        0.212   |        9.383   |  Neg. p = 0.0196  |
+|      726       |       1        |        0.915   |        0.118   |       15.142   |  Neg. p = 0.0196  |
+|      728       |       1        |        0.748   |        0.068   |       17.166   |  Neg. p = 0.0196  |
+|      729       |       1        |        0.960   |        0.075   |       20.647   |  Neg. p = 0.0196  |
+|      730       |       1        |        0.709   |        0.217   |        4.959   |  Neg. p = 0.0588  |
+|      731       |       1        |        0.585   |        0.133   |        6.985   |  Neg. p = 0.0196  |
+|      732       |       1        |        1.056   |        0.105   |       21.591   |  Neg. p = 0.0196  |
+|      733       |       1        |        1.721   |        0.272   |       24.903   |  Neg. p = 0.0196  |
+|      734       |       1        |        1.785   |        0.173   |       22.017   |  Neg. p = 0.0196  |
+|      735       |       1        |        2.123   |        0.296   |       28.349   |  Neg. p = 0.0196  |
+|      736       |       1        |        1.075   |        0.147   |       18.021   |  Neg. p = 0.0196  |
+|      741       |       1        |        4.012   |        0.240   |       11.719   |  Neg. p = 0.0196  |
+|      742       |       1        |        1.067   |        0.040   |       11.107   |  Neg. p = 0.0196  |
+|      743       |       1        |        1.479   |        0.203   |       10.171   |  Neg. p = 0.0196  |
+|      744       |       1        |        1.404   |        0.072   |       10.956   |  Neg. p = 0.0196  |
+|      745       |       1        |        0.933   |        0.203   |        4.583   |  Neg. p = 0.0588  |
+|      746       |       1        |        1.637   |        0.314   |        5.462   |  Neg. p = 0.0196  |
+|      748       |       1        |        0.837   |        0.080   |        5.412   |  Neg. p = 0.0196  |
+|      749       |       1        |        0.773   |        0.037   |       12.671   |  Neg. p = 0.0196  |
+|      751       |       1        |        0.991   |        0.076   |       21.093   |  Neg. p = 0.0196  |
+|      752       |       1        |        1.767   |        0.074   |       39.917   |  Neg. p = 0.0196  |
+|      753       |       1        |        0.933   |        0.080   |       20.349   |  Neg. p = 0.0196  |
+|      754       |       1        |        1.020   |        0.071   |        6.954   |  Neg. p = 0.0196  |
+|      755       |       1        |        0.751   |        0.117   |       11.314   |  Neg. p = 0.0196  |
+|      756       |       1        |        1.010   |        0.080   |       20.046   |  Neg. p = 0.0196  |
+|      757       |       1        |        0.938   |        0.149   |       12.829   |  Neg. p = 0.0392  |
+|      758       |       1        |        1.383   |        0.090   |       13.946   |  Neg. p = 0.0196  |
+|      759       |       1        |        1.022   |        0.098   |       16.340   |  Neg. p = 0.0196  |
+|      760       |       1        |        1.456   |        0.269   |       17.430   |  Neg. p = 0.0196  |
+|      761       |       1        |        1.011   |        0.077   |       19.776   |  Neg. p = 0.0196  |
+|      763       |       1        |        1.082   |        0.224   |       12.902   |  Neg. p = 0.0196  |
+|      764       |       1        |        0.636   |        0.066   |       13.761   |  Neg. p = 0.0196  |
+|      765       |       1        |        0.951   |        0.040   |       26.273   |  Neg. p = 0.0196  |
+|      766       |       1        |        1.310   |        0.226   |       13.497   |  Neg. p = 0.0196  |
+|      767       |       1        |        1.292   |        0.234   |       14.217   |  Neg. p = 0.0196  |
+|      768       |       1        |        1.928   |        0.147   |       19.216   |  Neg. p = 0.0196  |
+|      769       |       1        |        1.278   |        0.054   |       36.117   |  Neg. p = 0.0196  |
+|      770       |       1        |        1.406   |        0.296   |       13.028   |  Neg. p = 0.0196  |
+|      771       |       1        |        2.052   |        0.087   |       44.235   |  Neg. p = 0.0196  |
+|      772       |       1        |        1.547   |        0.169   |       23.924   |  Neg. p = 0.0196  |
+|      773       |       1        |        0.687   |        0.095   |       11.397   |  Neg. p = 0.0196  |
+|      781       |       1        |        1.141   |        0.105   |       19.897   |  Neg. p = 0.0196  |
+|      782       |       1        |        0.742   |        0.216   |        6.080   |  Neg. p = 0.0196  |
+|      783       |       1        |        1.089   |        0.191   |       13.402   |  Neg. p = 0.0196  |
+|      785       |       1        |        0.872   |        0.078   |       22.493   |  Neg. p = 0.0196  |
+|      786       |       1        |        1.024   |        0.163   |        7.773   |  Neg. p = 0.0392  |
+|      787       |       1        |        1.227   |        0.309   |        9.406   |  Neg. p = 0.0196  |
+|      788       |       1        |        0.548   |        0.031   |        7.209   |  Neg. p = 0.0196  |
+|      789       |       1        |        1.136   |        0.069   |       20.520   |  Neg. p = 0.0196  |
+|      790       |       1        |        1.360   |        0.368   |        4.389   |  Neg. p = 0.0588  |
+|      791       |       1        |        1.197   |        0.135   |        9.651   |  Neg. p = 0.0196  |
+|      793       |       1        |        0.558   |        0.125   |        2.967   |  Neg. p = 0.0980  |
+|      794       |       1        |        0.796   |        0.109   |        4.006   |  Neg. p = 0.0588  |
+|      795       |       1        |        0.984   |        0.164   |        8.662   |  Neg. p = 0.0196  |
+|      796       |       1        |        1.442   |        0.108   |       17.708   |  Neg. p = 0.0196  |
+|      797       |       1        |        1.205   |        0.035   |       31.337   |  Neg. p = 0.0196  |
+|      799       |       1        |        0.850   |        0.086   |       10.448   |  Neg. p = 0.0196  |
+|      801       |       1        |        1.176   |        0.041   |        4.011   |  Neg. p = 0.0392  |
+|      802       |       1        |        1.162   |        0.012   |       64.313   |  Neg. p = 0.0196  |
+|      803       |       1        |        1.766   |        0.076   |       39.953   |  Neg. p = 0.0196  |
+|      804       |       1        |        0.911   |        0.191   |        8.880   |  Neg. p = 0.0392  |
+|      805       |       1        |        0.652   |        0.053   |       16.648   |  Neg. p = 0.0196  |
+|      806       |       1        |        0.731   |        0.104   |       10.548   |  Neg. p = 0.0196  |
+|      807       |       1        |        1.465   |        0.047   |       25.262   |  Neg. p = 0.0196  |
+|      808       |       1        |        3.521   |        1.157   |       14.319   |  Neg. p = 0.0196  |
+|      810       |       1        |        1.743   |        0.187   |       21.047   |  Neg. p = 0.0196  |
+|      811       |       1        |        0.760   |        0.229   |        3.333   |  Neg. p = 0.0784  |
+|      812       |       1        |        0.765   |        0.052   |       16.788   |  Neg. p = 0.0196  |
+|      814       |       1        |        2.053   |        0.142   |       27.001   |  Neg. p = 0.0196  |
+|      816       |       1        |        1.290   |        0.171   |        9.147   |  Neg. p = 0.0196  |
+|      817       |       1        |        1.028   |        0.209   |        8.114   |  Neg. p = 0.0392  |
+|      818       |       1        |        1.852   |        0.122   |       27.169   |  Neg. p = 0.0196  |
+|      819       |       1        |        1.961   |        0.086   |       37.117   |  Neg. p = 0.0196  |
+|      821       |       1        |        1.480   |        0.200   |       16.516   |  Neg. p = 0.0196  |
+|      822       |       1        |        0.612   |        0.164   |        3.765   |  Neg. p = 0.0588  |
+|      825       |       1        |        1.895   |        0.156   |       33.663   |  Neg. p = 0.0196  |
+|      826       |       1        |        1.535   |        0.092   |       28.099   |  Neg. p = 0.0196  |
+|      827       |       1        |        1.501   |        0.231   |       19.154   |  Neg. p = 0.0196  |
+|      828       |       1        |        1.485   |        0.252   |       18.205   |  Neg. p = 0.0196  |
+|      829       |       1        |        0.939   |        0.136   |        8.444   |  Neg. p = 0.0196  |
+|      830       |       1        |        1.234   |        0.153   |       16.343   |  Neg. p = 0.0196  |
+|      831       |       1        |        0.928   |        0.133   |        8.203   |  Neg. p = 0.0392  |
+|      832       |       1        |        0.369   |        0.084   |        4.524   |  Neg. p = 0.0588  |
+|      833       |       1        |        5.690   |        0.005   |        9.838   |  Neg. p = 0.0196  |
+|      839       |       1        |        2.496   |        0.088   |       23.801   |  Neg. p = 0.0196  |
+|      840       |       1        |        0.973   |        0.028   |       13.683   |  Neg. p = 0.0392  |
+|      841       |       1        |        1.238   |        0.040   |       13.096   |  Neg. p = 0.0196  |
+|      842       |       1        |        0.455   |        0.035   |        4.650   |  Neg. p = 0.0784  |
+|      843       |       1        |        1.401   |        0.078   |       15.042   |  Neg. p = 0.0196  |
+|      844       |       1        |        0.945   |        0.041   |        9.976   |  Neg. p = 0.0196  |
+|      846       |       1        |        1.808   |        0.093   |       13.537   |  Neg. p = 0.0196  |
+|      848       |       1        |        1.802   |        0.015   |       19.050   |  Neg. p = 0.0196  |
+|      849       |       1        |        3.232   |        0.020   |       22.219   |  Neg. p = 0.0196  |
+|      850       |       1        |        1.666   |        0.034   |        8.782   |  Neg. p = 0.0196  |
+|      851       |       1        |        1.790   |        0.096   |        9.996   |  Neg. p = 0.0196  |
+|      863       |       1        |        1.797   |        0.112   |       18.138   |  Neg. p = 0.0196  |
+|      864       |       1        |        0.855   |        0.218   |        3.893   |  Neg. p = 0.0392  |
+|      866       |       1        |        1.818   |        0.208   |       13.770   |  Neg. p = 0.0196  |
+|      868       |       1        |        1.110   |        0.173   |        6.593   |  Neg. p = 0.0588  |
+|      869       |       1        |        0.776   |        0.236   |        3.765   |  Neg. p = 0.0784  |
+|      870       |       1        |        1.985   |        0.239   |       15.986   |  Neg. p = 0.0196  |
+|      873       |       1        |        1.278   |        0.109   |        9.113   |  Neg. p = 0.0196  |
+|      876       |       1        |        0.990   |        0.126   |        9.469   |  Neg. p = 0.0196  |
+|      877       |       1        |        0.695   |        0.071   |        8.475   |  Neg. p = 0.0196  |
+|      878       |       1        |        0.848   |        0.230   |        3.302   |  Neg. p = 0.0392  |
+|      879       |       1        |        0.972   |        0.078   |       13.433   |  Neg. p = 0.0196  |
+|      881       |       1        |        1.000   |        0.111   |       12.110   |  Neg. p = 0.0196  |
+|      882       |       1        |        0.964   |        0.180   |        7.856   |  Neg. p = 0.0196  |
+|      883       |       1        |        2.264   |        0.043   |       39.539   |  Neg. p = 0.0196  |
+|      884       |       1        |        0.729   |        0.159   |        4.299   |  Neg. p = 0.0392  |
+|      885       |       1        |        1.457   |        0.039   |       36.855   |  Neg. p = 0.0196  |
+|      886       |       1        |        0.951   |        0.029   |       26.248   |  Neg. p = 0.0196  |
+|      887       |       1        |        0.451   |        0.089   |        4.421   |  Neg. p = 0.0392  |
+|      893       |       1        |        0.941   |        0.240   |        4.175   |  Neg. p = 0.0784  |
+|      894       |       1        |        1.215   |        0.254   |        8.486   |  Neg. p = 0.0196  |
+|      895       |       1        |        1.177   |        0.171   |        7.751   |  Neg. p = 0.0588  |
+|      896       |       1        |        1.044   |        0.177   |        8.639   |  Neg. p = 0.0392  |
+|      897       |       1        |        1.025   |        0.142   |       10.417   |  Neg. p = 0.0392  |
+|      898       |       1        |        0.960   |        0.191   |        6.881   |  Neg. p = 0.0392  |
+|      899       |       1        |        1.724   |        0.116   |       18.032   |  Neg. p = 0.0196  |
+|      901       |       1        |        2.189   |        0.530   |       13.731   |  Neg. p = 0.0196  |
+|      903       |       1        |        1.377   |        0.302   |       13.364   |  Neg. p = 0.0392  |
+|      904       |       1        |        1.209   |        0.114   |       17.419   |  Neg. p = 0.0196  |
+|      905       |       1        |        1.537   |        0.271   |       16.935   |  Neg. p = 0.0196  |
+|      906       |       1        |        0.674   |        0.118   |       11.685   |  Neg. p = 0.0196  |
+|      907       |       1        |        0.829   |        0.152   |       11.631   |  Neg. p = 0.0196  |
+|      909       |       1        |        0.873   |        0.212   |        8.698   |  Neg. p = 0.0196  |
+|      910       |       1        |        1.146   |        0.161   |       12.046   |  Neg. p = 0.0196  |
+|      911       |       1        |        0.651   |        0.122   |        8.827   |  Neg. p = 0.0196  |
+|      912       |       1        |        1.086   |        0.071   |       25.879   |  Neg. p = 0.0196  |
+|      913       |       1        |        0.562   |        0.113   |        6.348   |  Neg. p = 0.0392  |
+|      915       |       1        |        0.956   |        0.110   |       18.935   |  Neg. p = 0.0196  |
+|      916       |       1        |        0.667   |        0.107   |        6.184   |  Neg. p = 0.0392  |
+|      918       |       1        |        1.698   |        0.221   |       26.493   |  Neg. p = 0.0196  |
+|      920       |       1        |        1.024   |        0.161   |        9.720   |  Neg. p = 0.0196  |
+|      921       |       1        |        1.175   |        0.416   |        5.640   |  Neg. p = 0.0392  |
+|      922       |       1        |        1.395   |        0.218   |       11.256   |  Neg. p = 0.0196  |
+|      923       |       1        |        1.824   |        0.077   |       24.496   |  Neg. p = 0.0196  |
+|      924       |       1        |        0.966   |        0.190   |        5.283   |  Neg. p = 0.0392  |
+|      925       |       1        |        1.880   |        0.154   |       18.299   |  Neg. p = 0.0196  |
+|      926       |       1        |        1.019   |        0.182   |        7.343   |  Neg. p = 0.0196  |
+|      927       |       1        |        1.066   |        0.144   |        8.538   |  Neg. p = 0.0392  |
+|      928       |       1        |        0.962   |        0.118   |        9.917   |  Neg. p = 0.0196  |
+|      929       |       1        |        0.976   |        0.131   |        8.870   |  Neg. p = 0.0196  |
+|      930       |       1        |        0.518   |        0.125   |        2.040   |  Neg. p = 0.0588  |
+|      931       |       1        |        0.974   |        0.145   |        6.415   |  Neg. p = 0.0392  |
+|      933       |       1        |        1.469   |        0.186   |       10.775   |  Neg. p = 0.0196  |
+|      935       |       1        |        1.278   |        0.181   |        4.998   |  Neg. p = 0.0392  |
+|      936       |       1        |        2.154   |        0.097   |       21.037   |  Neg. p = 0.0196  |
+|      937       |       1        |        1.266   |        0.224   |        7.418   |  Neg. p = 0.0196  |
+|      938       |       1        |        1.207   |        0.147   |       10.864   |  Neg. p = 0.0196  |
+|      939       |       1        |        2.070   |        0.151   |        6.874   |  Neg. p = 0.0392  |
+|      942       |       1        |        0.927   |        0.139   |        4.657   |  Neg. p = 0.0588  |
+|      944       |       1        |        2.311   |        0.097   |       23.637   |  Neg. p = 0.0196  |
+|      947       |       1        |        3.218   |        0.049   |       34.353   |  Neg. p = 0.0196  |
+|      948       |       1        |        2.457   |        0.760   |        2.284   |  Neg. p = 0.0980  |
+|      949       |       1        |        2.295   |        0.155   |       17.447   |  Neg. p = 0.0196  |
+|      951       |       1        |        0.936   |        0.099   |        7.717   |  Neg. p = 0.0392  |
+|      953       |       1        |        1.675   |        0.162   |        4.913   |  Neg. p = 0.0392  |
+|      954       |       1        |        0.716   |        0.057   |        6.994   |  Neg. p = 0.0392  |
+|      955       |       1        |        3.218   |        0.036   |       13.883   |  Neg. p = 0.0196  |
+|      956       |       1        |        1.504   |        0.021   |        9.341   |  Neg. p = 0.0196  |
+|      957       |       1        |        0.235   |        0.018   |        3.220   |  Neg. p = 0.0784  |
+|      961       |       1        |        1.703   |        0.000   |        6.820   |  Neg. p = 0.0392  |
+|      962       |       1        |        2.834   |        0.000   |       10.765   |  Neg. p = 0.0196  |
+|      965       |       1        |        2.012   |        0.000   |        7.707   |  Neg. p = 0.0196  |
+|      966       |       1        |        1.186   |        0.000   |        4.526   |  Neg. p = 0.0588  |
+|      967       |       1        |        1.699   |        0.000   |        5.649   |  Neg. p = 0.0392  |
+|      968       |       1        |        2.551   |        0.000   |        8.322   |  Neg. p = 0.0196  |
+|      971       |       1        |        0.739   |        0.000   |        2.767   |  Neg. p = 0.0784  |
+|      974       |       1        |        1.847   |        0.000   |        7.660   |  Neg. p = 0.0196  |
+|      976       |       1        |        1.203   |        0.000   |        4.727   |  Neg. p = 0.0392  |
+|      978       |       1        |        3.548   |        0.000   |        4.383   |  Neg. p = 0.0980  |
+|      979       |       1        |        2.045   |        0.000   |        6.369   |  Neg. p = 0.0588  |
+|      982       |       1        |        0.449   |        0.000   |        2.186   |  Neg. p = 0.0980  |
+|      986       |       1        |        3.184   |        0.000   |       10.893   |  Neg. p = 0.0196  |
+|      988       |       1        |        1.844   |        0.000   |        7.902   |  Neg. p = 0.0196  |
+|      990       |       1        |        4.042   |        0.000   |       15.771   |  Neg. p = 0.0196  |
+|      991       |       1        |        3.043   |        2.146   |        1.977   |  Neg. p = 0.0980  |
+|      992       |       1        |        3.993   |        0.000   |       10.731   |  Neg. p = 0.0196  |
+|      993       |       1        |        0.755   |        0.062   |       14.853   |  Neg. p = 0.0196  |
+|      994       |       1        |        0.795   |        0.202   |        5.682   |  Neg. p = 0.0196  |
+|      996       |       1        |        0.723   |        0.107   |        9.870   |  Neg. p = 0.0196  |
+|      998       |       1        |        0.811   |        0.111   |       13.497   |  Neg. p = 0.0196  |
+|      1001      |       1        |        0.449   |        0.124   |        4.764   |  Neg. p = 0.0588  |
+|      1003      |       1        |        0.866   |        0.327   |        4.675   |  Neg. p = 0.0196  |
+|      1006      |       1        |        1.701   |        0.156   |       30.526   |  Neg. p = 0.0196  |
+|      1008      |       1        |        1.223   |        0.085   |       19.345   |  Neg. p = 0.0196  |
+|      1016      |       1        |        1.490   |        0.021   |       61.632   |  Neg. p = 0.0196  |
+|      1017      |       1        |        1.626   |        0.358   |       16.601   |  Neg. p = 0.0196  |
+|      1045      |       1        |        3.129   |        0.128   |       12.927   |  Neg. p = 0.0196  |
+|      1046      |       1        |        0.628   |        0.079   |        9.766   |  Neg. p = 0.0196  |
+|      1047      |       1        |        0.598   |        0.062   |       13.426   |  Neg. p = 0.0196  |
+|      1048      |       1        |        1.082   |        0.150   |       15.361   |  Neg. p = 0.0196  |
+|      1049      |       1        |        1.045   |        0.114   |       18.773   |  Neg. p = 0.0196  |
+|      1050      |       1        |        0.987   |        0.085   |       23.462   |  Neg. p = 0.0196  |
+|      1051      |       1        |        0.691   |        0.152   |        7.363   |  Neg. p = 0.0196  |
+|      1052      |       1        |        0.551   |        0.132   |        4.981   |  Neg. p = 0.0196  |
+|      1053      |       1        |        1.581   |        0.097   |       33.100   |  Neg. p = 0.0196  |
+|      1054      |       1        |        0.788   |        0.047   |       15.891   |  Neg. p = 0.0196  |
+|      1055      |       1        |        0.799   |        0.090   |       16.397   |  Neg. p = 0.0196  |
+|      1057      |       1        |        0.512   |        0.123   |        6.836   |  Neg. p = 0.0196  |
+|      1058      |       1        |        1.106   |        0.524   |        3.497   |  Neg. p = 0.0588  |
+|      1059      |       1        |        1.395   |        0.122   |       21.581   |  Neg. p = 0.0196  |
+|      1060      |       1        |        0.809   |        0.091   |       14.427   |  Neg. p = 0.0196  |
+|      1061      |       1        |        0.569   |        0.065   |       10.292   |  Neg. p = 0.0196  |
+|      1062      |       1        |        0.867   |        0.296   |        5.461   |  Neg. p = 0.0392  |
+|      1063      |       1        |        1.240   |        0.058   |       38.777   |  Neg. p = 0.0196  |
+|      1064      |       1        |        2.861   |        0.290   |        2.172   |  Neg. p = 0.0980  |
+|      1068      |       1        |        1.538   |        0.000   |        7.973   |  Neg. p = 0.0196  |
+|      1069      |       1        |        1.491   |        0.000   |        6.660   |  Neg. p = 0.0196  |
+|      1075      |       1        |        0.000   |        1.811   |        4.229   |  Pos. p = 0.0784  |
+|      1077      |       1        |        0.341   |        0.038   |        6.204   |  Neg. p = 0.0196  |
+|      1078      |       1        |        0.401   |        0.079   |        4.805   |  Neg. p = 0.0392  |
+|      1080      |       1        |        1.431   |        0.066   |       30.713   |  Neg. p = 0.0196  |
+|      1081      |       1        |        1.260   |        0.117   |       17.263   |  Neg. p = 0.0196  |
+|      1082      |       1        |        0.561   |        0.077   |        5.089   |  Neg. p = 0.0980  |
+|      1083      |       1        |        0.911   |        0.162   |        7.826   |  Neg. p = 0.0196  |
+|      1084      |       1        |        0.844   |        0.063   |       20.466   |  Neg. p = 0.0196  |
+|      1085      |       1        |        1.223   |        0.092   |       24.105   |  Neg. p = 0.0196  |
+|      1086      |       1        |        1.296   |        0.143   |       20.210   |  Neg. p = 0.0196  |
+|      1087      |       1        |        0.599   |        0.047   |       16.836   |  Neg. p = 0.0196  |
+|      1088      |       1        |        0.524   |        0.104   |        6.365   |  Neg. p = 0.0196  |
+|      1089      |       1        |        1.049   |        0.078   |       14.915   |  Neg. p = 0.0196  |
+|      1091      |       1        |        0.816   |        0.111   |       10.841   |  Neg. p = 0.0196  |
+|      1093      |       1        |        1.004   |        0.059   |       11.832   |  Neg. p = 0.0196  |
+|      1094      |       1        |        2.028   |        0.251   |       10.825   |  Neg. p = 0.0196  |
+|      1095      |       1        |        0.644   |        0.113   |        6.161   |  Neg. p = 0.0588  |
+|      1096      |       1        |        0.827   |        0.126   |        8.386   |  Neg. p = 0.0392  |
+|      1097      |       1        |        1.348   |        0.064   |       23.964   |  Neg. p = 0.0196  |
+|      1098      |       1        |        0.677   |        0.065   |       11.735   |  Neg. p = 0.0196  |
+|      1100      |       1        |        3.170   |        0.334   |        8.898   |  Neg. p = 0.0196  |
+|      1103      |       1        |        2.201   |        0.245   |        5.005   |  Neg. p = 0.0784  |
+|      1106      |       1        |        1.191   |        0.000   |        4.299   |  Neg. p = 0.0784  |
+|      1115      |       1        |        0.000   |        1.055   |        2.905   |  Pos. p = 0.0980  |
+|      1116      |       1        |        1.767   |        0.000   |        6.215   |  Neg. p = 0.0392  |
+|      1117      |       1        |        2.444   |        0.000   |       10.393   |  Neg. p = 0.0196  |
+|      1120      |       1        |        2.698   |        0.000   |        9.240   |  Neg. p = 0.0196  |
+|      1126      |       1        |        1.222   |        0.000   |        4.886   |  Neg. p = 0.0392  |
+|      1129      |       1        |        1.928   |        0.000   |        7.380   |  Neg. p = 0.0196  |
+|      1130      |       1        |        0.539   |        0.000   |        2.225   |  Neg. p = 0.0980  |
+|      1131      |       1        |        1.999   |        0.000   |        6.671   |  Neg. p = 0.0196  |
+|      1134      |       1        |        3.192   |        0.000   |       11.166   |  Neg. p = 0.0196  |
+|      1135      |       1        |        0.000   |        0.000   |        0.000   |  Neg. p = 0.0980  |
+|      1136      |       1        |        3.667   |        0.000   |       10.714   |  Neg. p = 0.0196  |
+|      1137      |       1        |        1.401   |        0.000   |        6.626   |  Neg. p = 0.0588  |
+|      1138      |       1        |        1.952   |        0.000   |        6.660   |  Neg. p = 0.0392  |
+|      1139      |       1        |        1.219   |        0.000   |        5.049   |  Neg. p = 0.0392  |
+|      1141      |       1        |        4.926   |        0.000   |       17.042   |  Neg. p = 0.0196  |
+|      1143      |       1        |        3.150   |        0.000   |       10.071   |  Neg. p = 0.0196  |
+|      1144      |       1        |        1.011   |        0.000   |        4.263   |  Neg. p = 0.0980  |
+|      1145      |       1        |        2.099   |        0.000   |        7.195   |  Neg. p = 0.0392  |
+|      1147      |       1        |        0.927   |        0.000   |        4.410   |  Neg. p = 0.0980  |
+|      1149      |       1        |        3.983   |        0.000   |       13.874   |  Neg. p = 0.0196  |
+|      1156      |       1        |        1.086   |        0.059   |        6.437   |  Neg. p = 0.0392  |
+|      1159      |       1        |        3.792   |        0.078   |       18.217   |  Neg. p = 0.0196  |
+|      1161      |       1        |        1.460   |        0.122   |        9.574   |  Neg. p = 0.0196  |
+|      1162      |       1        |        1.534   |        0.073   |       17.773   |  Neg. p = 0.0196  |
+|      1164      |       1        |        0.986   |        0.033   |       18.703   |  Neg. p = 0.0196  |
+|      1165      |       1        |        1.037   |        0.107   |       13.952   |  Neg. p = 0.0196  |
+|      1166      |       1        |        0.697   |        0.046   |       13.291   |  Neg. p = 0.0196  |
+|      1168      |       1        |        0.409   |        0.088   |        4.378   |  Neg. p = 0.0784  |
+|      1171      |       1        |        1.031   |        0.094   |       16.329   |  Neg. p = 0.0196  |
+|      1174      |       1        |        0.851   |        0.120   |       11.414   |  Neg. p = 0.0196  |
+|      1175      |       1        |        1.180   |        0.117   |       17.122   |  Neg. p = 0.0196  |
+|      1177      |       1        |        0.875   |        0.180   |        9.141   |  Neg. p = 0.0196  |
+|      1178      |       1        |        0.688   |        0.068   |       14.496   |  Neg. p = 0.0196  |
+|      1180      |       1        |        1.132   |        0.070   |       18.089   |  Neg. p = 0.0196  |
+|      1182      |       1        |        0.294   |        0.080   |        2.562   |  Neg. p = 0.0980  |
+|      1185      |       1        |        0.590   |        0.093   |        7.319   |  Neg. p = 0.0588  |
+|      1186      |       1        |        0.368   |        0.109   |        3.289   |  Neg. p = 0.0784  |
+|      1187      |       1        |        0.755   |        0.128   |        8.744   |  Neg. p = 0.0196  |
+|      1188      |       1        |        0.561   |        0.107   |        5.752   |  Neg. p = 0.0196  |
+|      1189      |       1        |        0.584   |        0.090   |        7.359   |  Neg. p = 0.0392  |
+|      1191      |       1        |        0.678   |        0.096   |        4.286   |  Neg. p = 0.0196  |
+|      1198      |       1        |        2.320   |        0.086   |       15.103   |  Neg. p = 0.0196  |
+|      1207      |       1        |        1.991   |        0.016   |        4.235   |  Neg. p = 0.0588  |
+|      1214      |       1        |        0.852   |        0.000   |        2.972   |  Neg. p = 0.0980  |
+|      1219      |       1        |        1.498   |        0.000   |        5.621   |  Neg. p = 0.0392  |
+|      1224      |       1        |        2.637   |        0.503   |        3.870   |  Neg. p = 0.0980  |
+### ** Found _2_ sites under pervasive positive diversifying and _656_ sites under negative selection at p <= 0.1**
+(base) fred@192 Downloads % 
+
+
